@@ -5,20 +5,20 @@
 				"type" : "VISIONS",
 				"subtype" : "visionsHeroes",
 				"val" : 3,
-				"valueType" : "INDEPENDENT_MAX",
+				"valueType" : "AT_LEAST",
 				"propagator" : "HERO"
 			},
 			"visionsTowns" : {
 				"type" : "VISIONS",
 				"subtype" : "visionsTowns",
 				"val" : 3,
-				"valueType" : "INDEPENDENT_MAX",
+				"valueType" : "AT_LEAST",
 				"propagator" : "HERO"
 			},
 			"blockMagic" : {
 				"type" : "BLOCK_MAGIC_ABOVE",
 				"val" : 1,
-				"valueType" : "INDEPENDENT_MAX",
+				"valueType" : "AT_LEAST",
 				"propagator" : "BATTLE_WIDE",
 				"propagationUpdater" : "BONUS_OWNER_UPDATER",
 				"limiters" : [

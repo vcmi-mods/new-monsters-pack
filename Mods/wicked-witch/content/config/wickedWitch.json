@@ -47,7 +47,7 @@
 		},
 		"abilities" : {
 			"guardians" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "summonGuardians",
 				"addInfo" : {
 					"creature" : "kraven"

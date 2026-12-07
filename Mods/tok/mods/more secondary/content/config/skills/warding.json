@@ -16,7 +16,7 @@
 			"description" : "{Basic Warding}\n\nCreatures are enchanted with Magic Mirror (25%).",
 			"effects" : {
 				"enchanted" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
+					"type" : "BATTLE_EVENT_TRIGGER",
 					"val" : 22,
 					"subtype" : "enchanted",
 					"addInfo" : {
@@ -36,7 +36,7 @@
 			"description" : "{Advanced Warding}\n\nCreatures are enchanted with Magic Mirror (50%).",
 			"effects" : {
 				"enchanted" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
+					"type" : "BATTLE_EVENT_TRIGGER",
 					"val" : 47,
 					"subtype" : "enchanted",
 					"addInfo" : {
@@ -56,7 +56,7 @@
 			"description" : "{Expert Warding}\n\nCreatures are enchanted with Magic Mirror (75%).",
 			"effects" : {
 				"enchanted" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
+					"type" : "BATTLE_EVENT_TRIGGER",
 					"val" : 72,
 					"subtype" : "enchanted",
 					"addInfo" : {
