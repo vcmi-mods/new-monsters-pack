@@ -74,7 +74,7 @@
 				"description" : "{Casts Turn to Stone}\nCasts a spell: target is immobile and takes half damage. Ends when attacked or dispelled."
 			},
 			"deathStare" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "deathStare",
 				"addInfo" : {
 					"situation" : "melee"
