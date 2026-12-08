@@ -1,5 +1,62 @@
 {
 	"raDwarfShaman" : {
+		"description" : "{green|Dwarf Shaman}\n\n{gold|Special Abilities:}\nA ranged dwarf with 16 shots, 20% magic resistance and no wall penalty when shooting. It automatically casts Expert Haste and Stone Skin through its enchantment abilities, with five casts available.",
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACK_HEALTH",
+					"valueType" : "PERCENT_TO_BASE"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					5,
+					5,
+					5,
+					5,
+					5,
+					10
+				]
+			}
+		],
 		"name" : {
 			"plural" : "Dwarfs Shamans",
 			"singular" : "Dwarf Shaman"

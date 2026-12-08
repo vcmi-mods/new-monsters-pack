@@ -1,5 +1,6 @@
 {
 	"evilTreant" : {
+		"description" : "{green|Evil Treant}\n\n{gold|Special Abilities:}\nA stronger tree creature immune to mind spells. Once per battle, its Rebirth ability restores approximately half the initial stack when it is destroyed, with at least one creature returning.",
 		"abilities" : {
 			"mindImmunity" : {
 				"type" : "MIND_IMMUNITY"

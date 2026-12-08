@@ -22,8 +22,8 @@
 		"images" : {
 			"large" : "heroes/conflux/liana_l.png",
 			"small" : "heroes/conflux/liana_s.png",
-			"specialtyLarge" : "heroes/conflux/liana_sl.png",
-			"specialtySmall" : "heroes/conflux/liana_ss.png"
+			"specialtyLarge" : "heroes/conflux/liana_sl.bmp",
+			"specialtySmall" : "heroes/conflux/liana_ss.bmp"
 		},
 		"skills" : [
 			{
@@ -42,7 +42,7 @@
 			"biography" : "",
 			"name" : "Liana",
 			"specialty" : {
-				"description" : "{Pixie}\r\n\r\nIncreases Speed of any Pixie and Sprites by 1 and their Attack and Defense skills by 5% for every level.",
+				"description" : "{Pixie}\nPixies and Sprites gain +1 Speed and +5% base Attack and Defense for each 1 hero level, rounded up to whole stat points.",
 				"name" : "Pixie",
 				"tooltip" : "Creature bonus: Pixie"
 			}

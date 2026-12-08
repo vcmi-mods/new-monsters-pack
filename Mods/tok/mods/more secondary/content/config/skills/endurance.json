@@ -5,7 +5,7 @@
 			"might" : 6,
 			"magic" : 1
 		},
-		"specialty" : [], // generic specialty not applicable
+		"specialty" : [],
 		"base" : {
 			"effects" : {
 				"life" : {
@@ -21,7 +21,7 @@
 				"large" : "skills/endurance/LargeBasic.png",
 				"scenarioBonus" : "skills/endurance/blank.png"
 			},
-			"description" : "{Basic endurance}\n\nAll your creatures get a 5% health bonus in battle.",
+			"description" : "{Basic Endurance}\n\nIncreases the base health of your creatures by 5%.",
 			"effects" : {
 				"life" : {
 					"val" : 5
@@ -35,7 +35,7 @@
 				"large" : "skills/endurance/LargeAdvanced.png",
 				"scenarioBonus" : "skills/endurance/blank.png"
 			},
-			"description" : "{Advanced endurance}\n\nAll your creatures get a 10% health bonus in battle.",
+			"description" : "{Advanced Endurance}\n\nIncreases the base health of your creatures by 10%.",
 			"effects" : {
 				"life" : {
 					"val" : 10
@@ -49,7 +49,7 @@
 				"large" : "skills/endurance/LargeExpert.png",
 				"scenarioBonus" : "skills/endurance/blank.png"
 			},
-			"description" : "{Expert endurance}\n\nAll your creatures get a 15% health bonus.",
+			"description" : "{Expert Endurance}\n\nIncreases the base health of your creatures by 15%.",
 			"effects" : {
 				"life" : {
 					"val" : 15

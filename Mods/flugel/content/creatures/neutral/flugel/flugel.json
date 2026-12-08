@@ -1,5 +1,6 @@
 {
 	"flugel" : {
+		"description" : "{green|Flugel}\n\n{gold|Special Abilities:}\nA flying creature immune to mind spells. It has a three-headed melee attack, the King II trait (susceptible to Advanced Slayer) and can cast Advanced Lightning Bolt once per battle.",
 		"advMapAmount" : {
 			"max" : 3,
 			"min" : 1

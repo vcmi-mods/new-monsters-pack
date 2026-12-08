@@ -21,8 +21,8 @@
 		"images" : {
 			"large" : "heroes/castle/melaunchalot_l.png",
 			"small" : "heroes/castle/melaunchalot_s.png",
-			"specialtyLarge" : "heroes/castle/melaunchalot_sl.bmp",
-			"specialtySmall" : "heroes/castle/melaunchalot_ss.bmp"
+			"specialtyLarge" : "heroes/castle/melaunchalot_sl.png",
+			"specialtySmall" : "heroes/castle/melaunchalot_ss.png"
 		},
 		"skills" : [
 			{
@@ -39,7 +39,6 @@
 				"life" : {
 					"type" : "STACK_HEALTH",
 					"valueType" : "PERCENT_TO_BASE",
-					"propagator" : "BATTLE_WIDE",
 					"val" : 5,
 					"limiters" : [
 						{
@@ -54,9 +53,9 @@
 			"biography" : "to do",
 			"name" : "Melaunchalot",
 			"specialty" : {
-				"tooltip" : "Secondary Skill Bonus: Endurance",
+				"tooltip" : "Castle creatures: +5% base health.",
 				"name" : "Endurance",
-				"description" : "All your creatures from Castle get a permanent 5% health bonus."
+				"description" : "Own Castle creatures gain +5% base health."
 			}
 		}
 	}

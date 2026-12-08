@@ -1,0 +1,13 @@
+{
+	"blueFireTick" : {
+		"implements" : "battleEvent",
+		"script" : "battleEvent/blueFireTick",
+		"patches" : [],
+		"priority" : 0,
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : ""
+	}
+}

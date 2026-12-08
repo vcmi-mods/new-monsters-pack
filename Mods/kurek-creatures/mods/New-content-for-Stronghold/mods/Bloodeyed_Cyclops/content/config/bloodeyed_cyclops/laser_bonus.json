@@ -1,7 +1,7 @@
 {
 	"TWO_HEX_ATTACK_Eye" : {
 		"graphics" : {
-			"icon" : "spell/laser_ikona.bmp"
+			"icon" : "spell/laserikona.png"
 		}
 	}
 }

@@ -1,5 +1,6 @@
 {
 	"cr_tyrannosaurus" : {
+		"description" : "{green|Tyrannosaurus}\n\n{gold|Special Abilities:}\nA fearsome predator immune to Fear. Enemy living stacks have a 10% chance to lose their turn through Fear. It has the King III trait (susceptible to Expert Slayer) and prevents retreat or surrender in battles between heroes.",
 		"name" : {
 			"singular" : "Tyrannosaurus",
 			"plural" : "Tyrannosaurus"
@@ -40,7 +41,7 @@
 				"val" : 10,
 				"propagator" : "BATTLE_WIDE",
 				"propagationUpdater" : "BONUS_OWNER_UPDATER",
-				"description" : "PLACEHOLDER",
+				"description" : "{Fear}\nEnemy living stacks have a 10% chance to freeze in fear and skip their turn.",
 				"limiters" : [
 					"OPPOSITE_SIDE",
 					{
@@ -52,10 +53,12 @@
 			"fearless" : {
 				"type" : "FEARFUL",
 				"valueType" : "AT_MOST",
-				"description" : "PLACEHOLDER",
+				"description" : "{Fearless}\nImmune to fear.",
 				"val" : 0
 			},
 			"defensive" : {
+				"description" : "{No Retreat}\nNeither hero can retreat or surrender in a battle between two heroes. Does not prevent retreat against a hero-less army.",
+				"propagator" : "BATTLE_WIDE",
 				"type" : "BATTLE_CAN_FLEE",
 				"val" : -100,
 				"icon" : "bonuses/battleNoFleeingTyrannosaurus.png"

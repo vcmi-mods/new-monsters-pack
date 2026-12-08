@@ -4,7 +4,7 @@
 			"marineSerail" : {
 				"name" : "Marine Serail",
 				"battleground" : "new-monsters-pack.kurek-creatures.new-content-for-haven.marine-serail:marineserailbattlefield",
-				"blockedVisitable" : false,
+				"blockedVisitable" : true,
 				"onGuardedMessage" : "You approach the the infamous Marine Serail. Lewd, lascivious sounds and lights emanate from within. Do you wish to come inside?",
 				"onVisitedMessage" : "This Marine Serail is filled with water and no longer holds any treasures.",
 				"visitMode" : "once",

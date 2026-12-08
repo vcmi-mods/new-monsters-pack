@@ -1,5 +1,6 @@
 {
 	"lostsoul" : {
+		"description" : "{green|Lost Soul}\n\n{gold|Special Abilities:}\nA flying spirit whose destructive attacks disintegrate defeated creatures, preventing their normal restoration.",
 		"name" : {
 			"singular" : "Lost Soul",
 			"plural" : "Lost Souls"

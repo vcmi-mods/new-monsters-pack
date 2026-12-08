@@ -1,5 +1,6 @@
 {
 	"ashenSphinx" : {
+		"description" : "{green|Ashen Sphinx}\n\n{gold|Special Abilities:}\nA stronger flying undead sphinx with a 20% chance after attacking to transmute a surviving living enemy stack into Cursed Mummies without changing its surviving creature count.",
 		"name" : {
 			"plural" : "Ashen Sphinxes",
 			"singular" : "Ashen Sphinx"

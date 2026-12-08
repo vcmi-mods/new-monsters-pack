@@ -1,5 +1,62 @@
 {
 	"cr_bugbear" : {
+		"description" : "{green|Bugbear}\n\n{gold|Special Abilities:}\nA Stronghold warrior with Darkvision: it is immune to Blind, even when the Orb of Vulnerability is present.",
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACK_HEALTH",
+					"valueType" : "PERCENT_TO_BASE"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					5,
+					5,
+					5,
+					5,
+					5,
+					10
+				]
+			}
+		],
 		"name" : {
 			"singular" : "Bugbear",
 			"plural" : "Bugbears"
@@ -39,6 +96,7 @@
 		"doubleWide" : false,
 		"abilities" : {
 			"darkvision" : {
+				"description" : "{Darkvision}\nImmune to Blind, even when the Orb of Vulnerability is present.",
 				"type" : "SPELL_IMMUNITY",
 				"subtype" : "blind",
 				"addInfo" : 1

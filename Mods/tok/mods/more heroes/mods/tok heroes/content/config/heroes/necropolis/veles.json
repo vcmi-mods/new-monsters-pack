@@ -22,8 +22,8 @@
 			"antiMagic"
 		],
 		"images" : {
-			"large" : "heroes/necropolis/veles_l.bmp",
-			"small" : "heroes/necropolis/veles_s.bmp",
+			"large" : "heroes/necropolis/veles_l.png",
+			"small" : "heroes/necropolis/veles_s.png",
 			"specialtyLarge" : "heroes/necropolis/veles_sl.png",
 			"specialtySmall" : "heroes/necropolis/veles_ss.png"
 		},
@@ -40,7 +40,7 @@
 		"specialty" : {
 			"bonuses" : {
 				"maxWeakness" : {
-					"addInfo" : 3,
+					"addInfo" : 5,
 					"subtype" : "antiMagic",
 					"type" : "SPECIAL_FIXED_VALUE_ENCHANT"
 				}
@@ -50,9 +50,9 @@
 			"biography" : "",
 			"name" : "Veles",
 			"specialty" : {
-				"description" : "Maxed Anti-magic effect",
-				"name" : "Anti-magic",
-				"tooltip" : "Anti-magic"
+				"description" : "Anti-Magic always protects against spells of levels 1–5. Cost and duration follow normal rules.",
+				"name" : "Anti-Magic",
+				"tooltip" : "Anti-Magic: levels 1–5."
 			}
 		}
 	}

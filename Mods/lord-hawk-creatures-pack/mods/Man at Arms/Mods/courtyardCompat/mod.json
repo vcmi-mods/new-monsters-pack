@@ -1,0 +1,20 @@
+{
+	"name" : "Courtyard Compatibility - Stun Immunity",
+	"description" : "Extends Man-at-Arms Stun immunity to Granite Cupid Stun from Courtyard. Neither spell is replaced.",
+	"author" : "New Monsters Pack QA",
+	"version" : "1.0.0",
+	"modType" : "Compatibility",
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"depends" : [
+		"courtyard"
+	],
+	"creatures" : [
+		"config/stunImmunity.json"
+	],
+	"polish" : {
+		"name" : "Kompatybilność z Courtyard - Odporność na ogłuszenie",
+		"description" : "Rozszerza odporność Zbrojnych na ogłuszenie Granitowego Kupidyna z Courtyard. Nie zastępuje żadnego zaklęcia."
+	}
+}

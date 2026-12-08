@@ -1,5 +1,6 @@
 {
 	"acpBabaYaga" : {
+		"description" : "{green|Baba Yaga}\n\n{gold|Special Abilities:}\nA spellcaster familiar with swamp travel. Baba Yaga removes her hero's swamp movement penalty, is immune to Inferno even with the Orb of Vulnerability present, and can cast Expert Depletion three times per battle.",
 		"name" : {
 			"plural" : "Baba Yagas",
 			"singular" : "Baba Yaga"
@@ -47,7 +48,8 @@
 		"abilities" : {
 			"moveSwamp" : {
 				"type" : "NO_TERRAIN_PENALTY",
-				"subtype" : "swamp"
+				"subtype" : "swamp",
+				"propagator" : "HERO"
 			},
 			"infernoImmunity" : {
 				"type" : "SPELL_IMMUNITY",

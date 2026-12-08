@@ -1,5 +1,6 @@
 {
 	"bluefiredamageeffect" : {
+		"canCastOnSelf" : true,
 		"type" : "ability",
 		"targetType" : "CREATURE",
 		"name" : "Blue Fire",
@@ -42,7 +43,7 @@
 				"power" : 40, // Base damage
 				//				"aiValue" : 70,
 				"targetModifier" : {
-					"smart" : true
+					"smart" : false
 				},
 				"battleEffects" : {
 					"directDamage" : {

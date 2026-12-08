@@ -1,4 +1,5 @@
 {
+	"scripts" : ["config/lurker/magicLeechEvent.json"],
 	"name" : "Lurker",
 	"description" : "New unit - Lurker.",
 	"czech" : {

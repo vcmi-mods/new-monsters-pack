@@ -1,8 +1,9 @@
 {
 	"cr_plaguedoctor" : {
+		"description" : "{green|Plague Doctor}\n\n{gold|Special Abilities:}\nA healer and wielder of destructive magic. It can cast Expert Cure or Expert Death Ripple, sharing two casts per battle. It is immune to Death Ripple, which can harm friendly as well as enemy units.",
 		"name" : {
 			"singular" : "Plague Doctor",
-			"plural" : "Plague Doctor"
+			"plural" : "Plague Doctors"
 		},
 		"level" : 4,
 		"special" : false,
@@ -45,12 +46,14 @@
 				"val" : 2
 			},
 			"cure" : {
+				"description" : "{Cure}\nCan cast Expert Cure on allied units. Shares two casts per battle with Death Ripple; spell power equals four times the stack size. Heals and removes negative spell effects, but does not resurrect.",
 				"type" : "SPELLCASTER",
 				"subtype" : "cure",
 				"val" : 3,
 				"icon" : "bonuses/cure3.png"
 			},
 			"plague" : {
+				"description" : "{Death Ripple}\nCan cast Expert Death Ripple. Shares two casts per battle with Cure; spell power equals four times the stack size. Can damage friendly and enemy units that are not immune, including non-undead non-living creatures.",
 				"type" : "SPELLCASTER",
 				"subtype" : "deathRipple",
 				"val" : 3,

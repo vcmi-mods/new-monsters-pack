@@ -1,5 +1,6 @@
 {
 	"hillGiant" : {
+		"description" : "{green|Hill Giant}\n\n{gold|Special Abilities:}\nA large warrior immune to mind spells. Its attacks ignore 25% of the target's defence, and it grants its hero 4 additional sight radius.",
 		"abilities" : {
 			"sightSeer" : {
 				"type" : "SIGHT_RADIUS",

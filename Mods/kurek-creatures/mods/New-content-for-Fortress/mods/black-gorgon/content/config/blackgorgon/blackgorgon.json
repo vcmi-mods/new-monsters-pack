@@ -1,6 +1,6 @@
 {
 	"blackgorgon" : {
-		"description" : "{green|Black Gorgon}\r\n\r\nThe sturdy Black Demigorgons attack with their acidic breath.\r\n\r\n{gold|Special Abilities:}\r\n The Black Gorgon has a death stare with a 10% chance per attack of killing 1 creature in a troop outright per 10 Black Gorgons.\r\n\r\nIt can also change its enemies to stone with their cursed gaze and is immune to poison and acid damage.",
+		"description" : "{green|Black Gorgon}\r\n\r\nThe sturdy Black Demigorgons attack with their acidic breath.\r\n\r\n{gold|Special Abilities:}\r\n Each Black Gorgon has a 10% chance to kill one enemy outright after a melee attack, capped at 10% of the attacking stack (rounded up). Experience increases this chance and cap.\r\n\r\nIt can also change its enemies to stone with their cursed gaze and is immune to poison and acid damage.",
 		"name" : {
 			"plural" : "Black Gorgons",
 			"singular" : "Black Gorgon"
@@ -49,7 +49,8 @@
 				"addInfo" : {
 					"situation" : "melee"
 				},
-				"val" : 10
+				"val" : 10,
+				"stacking" : "nmp.blackGorgon.deathStare.melee"
 			},
 			"petrify" : {
 				"type" : "SPELL_AFTER_ATTACK",
@@ -183,51 +184,24 @@
 			},
 			{
 				"bonus" : {
-					"type" : "FEARFUL",
-					"val" : 10,
-					"propagator" : "BATTLE_WIDE",
-					"propagationUpdater" : "BONUS_OWNER_UPDATER",
-					"description" : "PLACEHOLDER",
-					"limiters" : [
-						"OPPOSITE_SIDE",
-						{
-							"type" : "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType" : "LIVING"
-						}
-					]
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true
-				]
-			},
-			{
-				"bonus" : {
 					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "deathStare",
 					"addInfo" : {
 						"situation" : "melee"
-					}
+					},
+					"stacking" : "nmp.blackGorgon.deathStare.melee"
 				},
 				"values" : [
-					13,
-					16,
-					19,
-					22,
-					25,
-					28,
-					31,
-					34,
-					37,
-					40
+					23,
+					26,
+					29,
+					32,
+					35,
+					38,
+					41,
+					44,
+					47,
+					50
 				]
 			}
 		],

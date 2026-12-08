@@ -25,7 +25,7 @@
 		"images" : {
 			"large" : "heroes/conflux/auris_l.png",
 			"small" : "heroes/conflux/auris_s.png",
-			"specialtyLarge" : "heroes/conflux/auris_sl.png",
+			"specialtyLarge" : "heroes/conflux/auris_sl.bmp",
 			"specialtySmall" : "heroes/conflux/auris_ss.png"
 		},
 		"skills" : [
@@ -37,9 +37,9 @@
 		"specialty" : {
 			"bonuses" : {
 				"maxEarthElemental" : {
-					"addInfo" : 3,
+					"type" : "SPELL",
 					"subtype" : "spell.airElemental",
-					"type" : "SPECIAL_FIXED_VALUE_ENCHANT"
+					"val" : 3
 				}
 			}
 		},
@@ -47,9 +47,9 @@
 			"biography" : "",
 			"name" : "Auris",
 			"specialty" : {
-				"description" : "{Air Elemental}\n",
-				"name" : "Air Elemental",
-				"tooltip" : ""
+				"description" : "{Summon Air Elementals}\nAlways casts this spell at Expert mastery.",
+				"name" : "Summon Air Elementals",
+				"tooltip" : "Expert Summon Air Elementals"
 			}
 		}
 	}

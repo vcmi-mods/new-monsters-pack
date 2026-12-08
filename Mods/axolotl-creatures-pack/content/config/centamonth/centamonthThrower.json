@@ -1,5 +1,6 @@
 {
 	"centamonthThrower" : {
+		"description" : "{green|Centamonth Thrower}\n\n{gold|Special Abilities:}\nA ranged Centamonth with eight shots, at least +1 morale and the King III trait (susceptible to Expert Slayer).",
 		"abilities" : {
 			"morale" : {
 				"type" : "MORALE",

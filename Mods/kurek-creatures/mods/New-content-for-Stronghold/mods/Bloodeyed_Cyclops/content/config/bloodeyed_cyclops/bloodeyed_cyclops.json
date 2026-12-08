@@ -4,7 +4,7 @@
 			"plural" : "Bloodeyed Cyclopes",
 			"singular" : "Bloodeyed Cyclop"
 		},
-		"description" : "{green|Bloodeyed Cyclop}\r\n\r\nBloodeyed Cyclopes are fearsome shamanic warriors who channel fiery energy through their glowing red eyes.\r\n\r\n{gold|Special Ability:}\r\n Their deadly eye beams incinerate enemies, dealing fire damage, and magically paralyze them with crimson energy, immobilizing them for a turn.\r\n\r\n Uniquely, they can use this beam effectively in close combat, where it can strike two units standing in a line. This makes them exceptionally versatile, both at range and in melee.\r\n\r\n As spiritual leaders of the cyclopes, they also possess the ability to cast the Misfortune spell, cursing their enemies with dreadful luck.",
+		"description" : "{green|Bloodeyed Cyclop}\r\n\r\nBloodeyed Cyclopes are fearsome shamanic warriors who channel fiery energy through their glowing red eyes.\r\n\r\n{gold|Special Ability:}\r\n Their deadly fiery eye beams strike enemies and have a 20% chance to paralyze the target until struck again or the effect expires (normally 3 rounds).\r\n\r\n Uniquely, they can use this beam effectively in close combat, where it can strike two units standing in a line. This makes them exceptionally versatile, both at range and in melee.\r\n\r\n As spiritual leaders of the cyclopes, they also possess the ability to cast the Misfortune spell, cursing their enemies with dreadful luck.",
 
 		"advMapAmount" : {
 			"max" : 9,

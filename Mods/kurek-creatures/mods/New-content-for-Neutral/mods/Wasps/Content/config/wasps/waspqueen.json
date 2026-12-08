@@ -4,7 +4,7 @@
 			"singular" : "Wasp Queen",
 			"plural" : "Wasp Queen" //there can be only one!
 		},
-		"description" : "{green|Wasp Queen}\r\n\r\nThe Wasp Queen is a rare and powerful entity, the heart and mind of the entire colony. Her unmatched abilities, including summoning wasps, laying eggs, and commanding her army, make her one of the most formidable foes in the realm.\r\n\r\n{gold|Special Abilities:}\r\n{gold|Flight:} Like other wasps, the Queen can fly, evading most attacks, though her true strength lies in defense and summoning guardians.\r\n{gold|Two Additional Retaliations:} The Queen is able to bite and sting while defending herself.\r\n{gold|Strike and Return:} Even though she isn't the fastest type of wasp, her majesty is still able to return to the hive after every strike.\r\n{gold|Venomous Sting 30 percent chance after attack:} Her attacks have a high chance to poison enemies, causing damage over time.\r\n{gold|Armor Piercing 20 percent chance:} The Queen can bypass enemy defenses, dealing enhanced damage.\r\n{gold|Egg Laying:} She can summon Worker Wasps, Sentry Wasps, and Warrior Wasps to bolster the hive's forces.\r\n{gold|Summoning Guards Drones at Battle Start:} At the start of combat, the Queen is surrounded by drones acting as her personal guardians.\r\n{gold|Bloodlust, Swarm, and Berserk before attack:} The Queen can enhance herself or disrupt foes with these spells, ensuring her dominance in battle. \r\n{gold|Mind Spell Immunity:} The Queen is immune to all mind-affecting spells, ensuring her hivemind commands cannot be disrupted.\r\n{gold|Poison Immunity:} The Queen is immune to poison, it is her natural protection. \r\n{gold|Acid Immunity:} The Queen is immune to acid, her chitinous armor is fully resistant to that.\r\n",
+		"description" : "{green|Wasp Queen}\r\n\r\nThe Wasp Queen is a rare and powerful entity, the heart and mind of the entire colony. Her unmatched abilities, including summoning wasps, laying eggs, and commanding her army, make her one of the most formidable foes in the realm.\r\n\r\n{gold|Special Abilities:}\r\n{gold|Flight:} Like other wasps, the Queen can fly, evading most attacks, though her true strength lies in defense and summoning guardians.\r\n{gold|Two Additional Retaliations:} The Queen is able to bite and sting while defending herself.\r\n{gold|Strike and Return:} Even though she isn't the fastest type of wasp, her majesty is still able to return to the hive after every strike.\r\n{gold|Venomous Sting 30 percent chance after attack:} Her attacks have a high chance to poison enemies, causing damage over time.\r\n{gold|Armor Piercing (30% enemy Defense reduction):} The Queen can bypass enemy defenses, dealing enhanced damage.\r\n{gold|Egg Laying:} She can summon Worker Wasps, Sentry Wasps, and Warrior Wasps to bolster the hive's forces.\r\n{gold|Summoning Guards Drones at Battle Start:} At the start of combat, the Queen is surrounded by drones acting as her personal guardians.\r\n{gold|Bloodlust, Wasp Swarm, and Berserk:} The Queen can cast these spells manually. Advanced Wasp Swarm deals damage and slows an enemy. \r\n{gold|Mind Spell Immunity:} The Queen is immune to all mind-affecting spells, ensuring her hivemind commands cannot be disrupted.\r\n{gold|Poison Immunity:} The Queen is immune to poison, it is her natural protection. \r\n{gold|Acid Immunity:} The Queen is immune to acid, her chitinous armor is fully resistant to that.\r\n",
 		"faction" : "neutral",
 		"level" : 99,
 		"cost" : {
@@ -67,7 +67,7 @@
 				"addInfo" : 70,
 				"subtype" : "selfbloodlust",
 				"icon" : "wasps/bonusbloodlustwaspqueen.png",
-				"description" : "{Bloodlustful}\nCasts bloodlust on itself. +100 dmg, 2 rounds."
+				"description" : "{Bloodlustful}\nCasts Bloodlust on itself. +6 Attack in melee for 2 rounds."
 			},
 			"castsberserk" : {
 				"type" : "SPELLCASTER",
@@ -95,12 +95,11 @@
 				"description" : "{Symbiosis with Drones}\nDrones copulate with the queen at the start of turn, healing her."
 			},
 			"castswaspswarmability" : {
-				"type" : "ENCHANTER",
+				"type" : "SPELLCASTER",
 				"val" : 2,
-				"addInfo" : 3,
 				"subtype" : "waspswarmability",
 				"icon" : "wasps/bonusadvancedwaspswarmability.png",
-				"description" : "{Casts Advanced Wasp Swarm}\nCasts before action, deals dmg, 1 turn -50% speed, 3 rounds cooldown before next cast."
+				"description" : "{Casts Advanced Wasp Swarm}\nManually casts on an enemy, deals damage and reduces speed by 50% until its next turn. Uses one spell cast."
 			},
 			"summonwasps1" : {
 				"type" : "ENCHANTER",

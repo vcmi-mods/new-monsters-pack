@@ -49,17 +49,7 @@
 
 				"battleEffects" : {
 					"dispel" : {
-						"dispelNegative" : false,
-
-						"dispelNeutral" : true,
-
-						"dispelPositive" : false,
-
-						"ignoreImmunity" : false,
-
-						"optional" : false,
-
-						"type" : "core:dispel"
+						"type" : "stoneToFleshOnly"
 					}
 				},
 
@@ -79,17 +69,7 @@
 			"base" : {
 				"battleEffects" : {
 					"dispel" : {
-						"dispelNegative" : false,
-
-						"dispelNeutral" : true,
-
-						"dispelPositive" : false,
-
-						"ignoreImmunity" : false,
-
-						"optional" : false,
-
-						"type" : "core:dispel"
+						"type" : "stoneToFleshOnly"
 					}
 				},
 
@@ -105,17 +85,7 @@
 
 				"battleEffects" : {
 					"dispel" : {
-						"dispelNegative" : false,
-
-						"dispelNeutral" : true,
-
-						"dispelPositive" : false,
-
-						"ignoreImmunity" : false,
-
-						"optional" : false,
-
-						"type" : "core:dispel"
+						"type" : "stoneToFleshOnly"
 					}
 				},
 
@@ -137,17 +107,7 @@
 
 				"battleEffects" : {
 					"dispel" : {
-						"dispelNegative" : false,
-
-						"dispelNeutral" : true,
-
-						"dispelPositive" : false,
-
-						"ignoreImmunity" : false,
-
-						"optional" : false,
-
-						"type" : "core:dispel"
+						"type" : "stoneToFleshOnly"
 					}
 				},
 
@@ -169,17 +129,7 @@
 
 				"battleEffects" : {
 					"dispel" : {
-						"dispelNegative" : false,
-
-						"dispelNeutral" : true,
-
-						"dispelPositive" : false,
-
-						"ignoreImmunity" : false,
-
-						"optional" : false,
-
-						"type" : "core:dispel"
+						"type" : "stoneToFleshOnly"
 					}
 				},
 
@@ -206,7 +156,7 @@
 		},
 
 		"sounds" : {
-			"cast" : "bastion/stonetoflesh.wav"
+			"cast" : "DISPELL"
 		},
 
 		"targetCondition" : {

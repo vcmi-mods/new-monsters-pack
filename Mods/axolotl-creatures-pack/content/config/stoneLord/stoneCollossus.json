@@ -1,5 +1,6 @@
 {
 	"stoneCollossus" : {
+		"description" : "{green|Stone Collossus}\n\n{gold|Special Abilities:}\nA non-living stone construct unaffected by morale. It can cast Basic Earthquake once per battle, damaging enemy fortifications.",
 		"abilities" : {
 			"nonLiving" : {
 				"type" : "NON_LIVING"

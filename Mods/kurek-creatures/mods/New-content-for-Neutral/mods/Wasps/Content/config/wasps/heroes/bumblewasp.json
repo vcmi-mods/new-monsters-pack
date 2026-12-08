@@ -61,8 +61,8 @@
 			"biography" : "Bumblewasp, the great hero of the wasps, is a tireless champion devoted to the well-being of the hive. With a robust golden-striped body and powerful wings, he ventures far and wide, collecting the finest nectar to craft potent honey that restores vitality to all who partake. Revered for his bravery and selflessness, Bumblewasp is a symbol of resilience and the hive’s unwavering spirit.",
 			"specialty" : {
 				"name" : "Passive Bonus: Life Source",
-				"description" : "All creatures receive +5% Health.",
-				"tooltip" : "+5% Health"
+				"description" : "All creatures receive +1 base Health and +4% Health.",
+				"tooltip" : "+1 base HP, +4% HP"
 			}
 		}
 	}

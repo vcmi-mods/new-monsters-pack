@@ -1,5 +1,6 @@
 {
 	"cr_kobold" : {
+		"description" : "{green|Kobold}\n\n{gold|Special Abilities:}\nA creature that deals 50% extra damage to Pixies, Sprites and Gnomes. It can return to its starting position after striking and cast Basic Land Mine once per battle.",
 		"name" : {
 			"singular" : "Kobold",
 			"plural" : "Kobolds"
@@ -54,6 +55,7 @@
 				"icon" : "bonuses/hatekoboldxgnome.png"
 			},
 			"return" : {
+				"description" : "{Return after Strike}\nCan return to its starting position after a melee attack, if still able to move. The target can retaliate normally.",
 				"type" : "RETURN_AFTER_STRIKE"
 			},
 			"spellPower" : {
@@ -65,6 +67,7 @@
 				"val" : 1
 			},
 			"spellcaster" : {
+				"description" : "{Land Mine}\nCan cast Basic Land Mine once per battle, placing up to four mines. Mine damage does not scale with stack size from its innate bonuses.",
 				"type" : "SPELLCASTER",
 				"subtype" : "landMine",
 				"val" : 1,

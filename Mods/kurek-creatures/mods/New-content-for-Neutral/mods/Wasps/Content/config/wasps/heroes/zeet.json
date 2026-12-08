@@ -33,9 +33,9 @@
 		"specialty" : {
 			"bonuses" : {
 				"maxwaspworker" : {
-					"addInfo" : 3,
+					"type" : "SPELL",
 					"subtype" : "summonwaspworker",
-					"type" : "SPECIAL_FIXED_VALUE_ENCHANT"
+					"val" : 3
 				}
 			}
 		},

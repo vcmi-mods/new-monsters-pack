@@ -1,5 +1,6 @@
 {
 	"serpentine" : {
+		"description" : "{green|Serpentine}\n\n{gold|Special Abilities:}\nA fearless serpent with a two-hex breath attack and the King II trait (susceptible to Advanced Slayer). It removes its hero's swamp movement penalty; its breath can strike a second unit behind the target.",
 		"abilities" : {
 			"fearless" : {
 				"type" : "FEARFUL",
@@ -116,7 +117,7 @@
 				"bonus" : {
 					"type" : "SPELL_AFTER_ATTACK",
 					"subtype" : "implosion",
-					"addInfo" : 1000
+					"addInfo" : [ 3, 0, -1 ]
 				},
 				"values" : [
 					10,

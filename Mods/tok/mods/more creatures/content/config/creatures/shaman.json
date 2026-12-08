@@ -1,5 +1,6 @@
 {
 	"cr_shaman" : {
+		"description" : "{green|Shaman}\n\n{gold|Special Abilities:}\nA spiritual warrior that allows good, neutral and unaffiliated creatures to count as one alignment for army composition morale. It automatically casts Advanced Anti-Magic on itself at battle start and each round.",
 		"name" : {
 			"singular" : "Shaman",
 			"plural" : "Shamans"
@@ -36,17 +37,23 @@
 		},
 		"doubleWide" : false,
 		"abilities" : {
+			"alignmentMixNone" : {"type": "ALIGNMENT_MIX", "subtype": "alignmentNone", "propagator": "ARMY", "hidden": true},
 			"alignmentMixGood" : {
+				"description" : "{Non-evil army}\nGood, neutral and unaffiliated creatures in this army count as one alignment for the army composition morale bonus. Evil factions are not included.",
+				"propagator" : "ARMY",
 				"type" : "ALIGNMENT_MIX",
 				"subtype" : "alignmentGood",
 				"icon" : "bonuses/shaman_nonevil.png"
 			},
 			"alignmentMixNeutral" : {
+				"hidden" : true,
+				"propagator" : "ARMY",
 				"type" : "ALIGNMENT_MIX",
 				"subtype" : "alignmentNeutral",
 				"icon" : "bonuses/shaman_nonevil.png"
 			},
 			"airShield" : {
+				"description" : "{Anti-Magic}\nAt battle start and at the start of each subsequent round, casts Advanced Anti-Magic on itself. Blocks magic of levels 1–4 (including friendly spells) and removes negative and neutral spell effects, subject to normal spell rules.",
 				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "enchanted",
 				"addInfo" : {

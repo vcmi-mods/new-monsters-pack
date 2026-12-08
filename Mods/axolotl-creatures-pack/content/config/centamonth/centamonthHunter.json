@@ -1,5 +1,6 @@
 {
 	"centamonthHunter" : {
+		"description" : "{green|Centamonth Hunter}\n\n{gold|Special Abilities:}\nA warrior with at least +1 morale and the King III trait (susceptible to Expert Slayer).",
 		"abilities" : {
 			"morale" : {
 				"type" : "MORALE",

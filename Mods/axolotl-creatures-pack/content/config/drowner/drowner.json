@@ -1,5 +1,6 @@
 {
 	"acpDrowner" : {
+		"description" : "{green|Moss Thrall}\n\n{gold|Special Abilities:}\nA fungus-infested creature immune to mind spells. Its attacks apply Fungal Infection and may also inflict Parasitic Fungus (20%); it is immune to the latter effect, even with the Orb of Vulnerability present.",
 		"name" : {
 			"plural" : "Moss Thralls",
 			"singular" : "Moss Thrall"

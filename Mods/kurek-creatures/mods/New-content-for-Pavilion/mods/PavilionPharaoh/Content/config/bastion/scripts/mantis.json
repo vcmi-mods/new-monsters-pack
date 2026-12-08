@@ -1,0 +1,9 @@
+{
+	"core:obstacle" : {
+		"patches" : {
+			"appendItems" : [
+				"spells/mantisQuicksand"
+			]
+		}
+	}
+}

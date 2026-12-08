@@ -11,7 +11,7 @@
 		"hasDoubleWeek" : false,
 		"faction" : "neutral",
 		"excludeFromRandomization" : true,
-		"description" : "{green|Orange Dragon}\r\n\r\nAny forest under the protection of an orange dragon is a calm and magical place, one best left alone if you're wise. Like the sprite, this creature is born magically, spawned by the forces of Nature from a clear pool of water.\r\n\r\n{gold|Special Abilities:}\r\n Orange dragons are almost completely immune to magical attacks, reflecting spells back at the caster (70%, similar to the Magic Mirror spell). \r\n\r\nThey can also cast spells such as Confusion, Fire Ring, Fireball, Lightning Bolt, Ice Bolt, Ice Ring, Inferno, Meteor Shower, Chain Lightning and Magic Arrow.",
+		"description" : "{green|Orange Dragon}\r\n\r\nAny forest under the protection of an orange dragon is a calm and magical place, one best left alone if you're wise. Like the sprite, this creature is born magically, spawned by the forces of Nature from a clear pool of water.\r\n\r\n{gold|Special Abilities:}\r\n Orange dragons have a 70% chance to reflect eligible hostile single-target spells cast by a hero onto a random enemy unit (Magic Mirror). They are not immune to all spells. With Stack Experience enabled, reflection increases by 3 percentage points per experience rank, reaching 100% at rank 10. \r\n\r\nThey can also cast spells such as Confusion, Fire Ring, Fireball, Lightning Bolt, Ice Bolt, Ice Ring, Inferno, Meteor Shower, Chain Lightning and Magic Arrow. With Stack Experience enabled, before its first strike in an attack action the dragon has a 5% chance per rank to clone itself (maximum 50%), if it has no living clone. Counterattacks do not trigger this ability.",
 		"aiValue" : 35501,
 		"attack" : 20,
 		"cost" : {
@@ -263,33 +263,26 @@
 			},
 			{
 				"bonus" : {
-					"type" : "BATTLE_EVENT_TRIGGER",
-					"subtype" : "enchanted",
-					"addInfo" : {
-						"spell" : "magicMirror"
-					}
+					"type" : "MAGIC_MIRROR",
+					"valueType" : "ADDITIVE_VALUE"
 				},
 				"values" : [
-					1,
-					1,
-					1,
-					2,
-					2,
-					2,
 					3,
-					3,
-					3,
-					3
+					6,
+					9,
+					12,
+					15,
+					18,
+					21,
+					24,
+					27,
+					30
 				]
 			},
 			{
 				"bonus" : {
-					"type" : "SPELL_BEFORE_ATTACK",
-					"subtype" : "clone",
-					"addInfo" : [
-						3,
-						0
-					],
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "orangeSelfClone",
 					"icon" : "bonuses/clone3.png"
 				},
 				"values" : [
@@ -309,7 +302,7 @@
 				"bonus" : {
 					"type" : "FEARFUL",
 					"valueType" : "AT_MOST",
-					"description" : "PLACEHOLDER",
+					"description" : "{Fearless}\nImmune to fear.",
 					"val" : 0
 				},
 				"values" : [

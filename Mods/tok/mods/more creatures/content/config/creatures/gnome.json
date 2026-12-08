@@ -1,5 +1,6 @@
 {
 	"cr_gnome" : {
+		"description" : "{green|Gnome}\n\n{gold|Special Abilities:}\nA ranged creature with 13 shots, immunity to mind spells and a 75% Magic Mirror chance.",
 		"name" : {
 			"singular" : "Gnome",
 			"plural" : "Gnomes"
@@ -36,6 +37,7 @@
 		},
 		"doubleWide" : false,
 		"abilities" : {
+			"shooter" : {"type": "SHOOTER"},
 			"immuneToMind" : {
 				"type" : "MIND_IMMUNITY"
 			},

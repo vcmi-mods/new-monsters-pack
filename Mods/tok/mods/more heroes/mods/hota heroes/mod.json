@@ -11,7 +11,6 @@
 	"modType" : "Heroes",
 	"keepDisabled" : true,
 	"depends" : [
-		"hota.cove",
 		"hota.interference"
 	],
 	"heroes" : [

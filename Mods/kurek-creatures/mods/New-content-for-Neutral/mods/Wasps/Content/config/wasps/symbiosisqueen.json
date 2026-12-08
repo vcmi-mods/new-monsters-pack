@@ -39,7 +39,7 @@
 		"targetType" : "CREATURE",
 		"levels" : {
 			"base" : {
-				"range" : "0",
+				"range" : "X",
 				"cost" : 0,
 				//			"aiValue" : 20,
 				"power" : 10,

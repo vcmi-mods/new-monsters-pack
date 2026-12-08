@@ -1,5 +1,6 @@
 {
 	"sellsword" : {
+		"description" : "{green|Sellsword}\n\n{gold|Special Abilities:}\nA mercenary unaffected by morale. Sellswords generate 450 gold per day for their hero and reduce the cost of surrender by 40%.",
 		"abilities" : {
 			"noMorale" : {
 				"type" : "NO_MORALE"

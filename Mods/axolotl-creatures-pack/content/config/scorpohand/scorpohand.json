@@ -1,5 +1,6 @@
 {
 	"scorpohand" : {
+		"description" : "{green|Scorpohand}\n\n{gold|Special Abilities:}\nA venomous creature whose melee attacks can inflict Poison (30%) and Weakness (70%).",
 		"abilities" : {
 			"castPoison" : {
 				"type" : "SPELL_AFTER_ATTACK",

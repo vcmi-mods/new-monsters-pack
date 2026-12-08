@@ -40,45 +40,10 @@
 			}
 		],
 		"specialty" : {
-			"base" : {
-				"limiters" : [
-					{
-						"type" : "CREATURE_TYPE_LIMITER",
-						"creature" : "waspworker",
-						"includeUpgrades" : true
-					},
-					{
-						"type" : "CREATURE_TYPE_LIMITER",
-						"creature" : "wasps/waspqueenspecsmall",
-						"includeUpgrades" : true
-					},
-					{
-						"type" : "CREATURE_TYPE_LIMITER",
-						"creature" : "waspwarrior",
-						"includeUpgrades" : true
-					},
-					{
-						"type" : "CREATURE_TYPE_LIMITER",
-						"creature" : "waspdrone",
-						"includeUpgrades" : true
-					},
-					{
-						"type" : "CREATURE_TYPE_LIMITER",
-						"creature" : "hornetdrone",
-						"includeUpgrades" : true
-					},
-					{
-						"type" : "CREATURE_TYPE_LIMITER",
-						"creature" : "waspqueen",
-						"includeUpgrades" : true
-					}
-				],
-				"type" : "PRIMARY_SKILL",
-				"val" : 5
-			},
 			"bonuses" : {
 				"attack" : {
 					"limiters" : [
+						"anyOf",
 						{
 							"type" : "CREATURE_TYPE_LIMITER",
 							"creature" : "waspworker",
@@ -116,6 +81,7 @@
 				},
 				"defence" : {
 					"limiters" : [
+						"anyOf",
 						{
 							"type" : "CREATURE_TYPE_LIMITER",
 							"creature" : "waspworker",

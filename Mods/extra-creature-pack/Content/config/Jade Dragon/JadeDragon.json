@@ -1,5 +1,62 @@
 {
 	"expJadeDragon" : {
+		"description" : "{green|Jade Dragon}\n\n{gold|Special Abilities:}\nA flying dragon with 40% magic resistance and immunity to negative Water Magic effects. Its two-hex breath can also strike a unit behind its target.",
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACK_HEALTH",
+					"valueType" : "PERCENT_TO_BASE"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					2,
+					2,
+					2,
+					2,
+					2,
+					5
+				]
+			}
+		],
 		"name" : {
 			"plural" : "Jade Dragons",
 			"singular" : "Jade Dragon"

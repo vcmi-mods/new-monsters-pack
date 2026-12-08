@@ -1,5 +1,6 @@
 {
 	"lionman" : {
+		"description" : "{green|Lionman}\n\n{gold|Special Abilities:}\nA fierce warrior with at least +1 luck. Its attacks ignore 10% of enemy defence, it increases enemy spell costs by 5 mana and can cast Expert Quicksand once per battle.",
 		"abilities" : {
 			"selfluck" : {
 				"type" : "LUCK",

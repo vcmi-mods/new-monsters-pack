@@ -1,5 +1,6 @@
 {
 	"roper" : {
+		"description" : "{green|Roper}\n\n{gold|Special Abilities:}\nA creature that anchors enemies with a 90% chance of binding them after an attack. It gains 50 additional defence when defending.",
 		"abilities" : {
 			"binds" : {
 				"type" : "SPELL_AFTER_ATTACK",

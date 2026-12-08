@@ -1,0 +1,8 @@
+{
+	"new-monsters-pack.kurek-creatures.new-content-for-pavilion.pavilionpharaoh:pharaoh" : {
+		"secondarySkills" : {
+			"resistance" : 0,
+			"hota.interference:interference" : 5
+		}
+	}
+}

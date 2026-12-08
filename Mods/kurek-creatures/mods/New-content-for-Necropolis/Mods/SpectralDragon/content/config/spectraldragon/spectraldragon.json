@@ -19,7 +19,7 @@
 					2
 				],
 				"icon" : "iconsbig/bonuscurse2.png",
-				"description" : "{Casts Advanced Curse}\nCurses target after attack, -1 DMG, min damage for 3 turns."
+				"description" : "{Casts Advanced Curse}\nCasts Curse before melee attacks: minimum damage minus 1 for 3 rounds by default."
 			},
 
 			"canFly" : {
@@ -467,45 +467,6 @@
 					"subtype" : "water",
 
 					"type" : "NEGATIVE_EFFECTS_IMMUNITY"
-				},
-
-				"values" : [
-					false,
-
-					false,
-
-					false,
-
-					false,
-
-					true,
-
-					true,
-
-					true,
-
-					true,
-
-					true,
-
-					true
-				]
-			},
-
-			{
-				"bonus" : {
-					"type" : "FEARFUL",
-					"val" : 10,
-					"propagator" : "BATTLE_WIDE",
-					"propagationUpdater" : "BONUS_OWNER_UPDATER",
-					"description" : "PLACEHOLDER",
-					"limiters" : [
-						"OPPOSITE_SIDE",
-						{
-							"type" : "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType" : "LIVING"
-						}
-					]
 				},
 
 				"values" : [

@@ -1,6 +1,6 @@
 {
 	"purpledragon" : {
-		"description" : "{green|Purple Dragon}\r\n\r\nThe purple dragon is a majestic creature with scales that shimmer like amethyst as it soars high in the skies. It is likely the oldest dragon species the world has ever seen.\r\n\r\n{gold|Special Abilities:}\r\nIts blue fiery breath covers a large area, leaving flames that burn longer than ordinary fire. These burns cannot be healed for 2 turns.\r\n\r\nThis dragon possesses a unique resistance to magic, protecting it from most spells.",
+		"description" : "{green|Purple Dragon}\r\n\r\nThe purple dragon is a majestic creature with scales that shimmer like amethyst as it soars high in the skies. It is likely the oldest dragon species the world has ever seen.\r\n\r\n{gold|Special Abilities:}\r\nIts blue fiery breath covers a large area, leaving flames that burn longer than ordinary fire. Deals 50 fire damage at the start of each of the next 2 rounds. Prevents standard healing and resurrection spells and First Aid while active. Dispel can remove the burn.\r\n\r\nThis dragon possesses a unique resistance to magic, protecting it from most spells.",
 		"name" : {
 			"plural" : "Purple Dragons",
 			"singular" : "Purple Dragon"
@@ -74,7 +74,7 @@
 				"subtype" : "bluefire",
 				"val" : 100,
 				"icon" : "IconsBig/bonusbluefire.png",
-				"description" : "{Blue Fire}\nBurns target with 100 dmg at the start of 2 turns. Most spells cannot heal these burns."
+				"description" : "{Blue Fire}\nDeals 50 fire damage at the start of each of the next 2 rounds. Prevents standard healing and resurrection spells and First Aid while active. Dispel can remove the burn."
 			}
 		},
 		"stackExperience" : [

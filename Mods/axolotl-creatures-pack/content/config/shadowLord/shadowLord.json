@@ -1,5 +1,6 @@
 {
 	"shadowLord" : {
+		"description" : "{green|Shadow Lord}\n\n{gold|Special Abilities:}\nA mysterious creature that automatically casts Expert Clone on eligible targets through its enchantment ability. It has five casts per battle and is unaffected by morale and luck.",
 		"abilities" : {
 			"casts" : {
 				"type" : "CASTS",

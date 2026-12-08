@@ -12,10 +12,7 @@
 	"compatibility" : {
 		"min" : "1.4.0"
 	},
-	"depends" : [
-		"ruins-town",
-		"new-monsters-pack.tok.more creatures"
-	],
+	"depends" : [],
 	"changelog" : {
 		"1.0.0" : [
 			"Initial release"

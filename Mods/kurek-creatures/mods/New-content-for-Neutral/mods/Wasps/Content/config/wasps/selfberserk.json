@@ -7,7 +7,7 @@
 			"fire" : true
 		},
 		"level" : 4,
-		"power" : 0,
+		"power" : 1,
 		"defaultGainChance" : 0,
 		"gainChance" : {
 			"castle" : 0,

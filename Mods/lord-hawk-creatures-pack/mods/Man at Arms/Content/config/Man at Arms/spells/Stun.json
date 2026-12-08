@@ -1,6 +1,6 @@
 {
 	"hstun" : {
-		"type" : "ability",
+		"type" : "combat",
 		"name" : "Stun",
 		"school" : {
 			"air" : true,
@@ -10,8 +10,13 @@
 		},
 		"level" : 4,
 		"power" : 10,
-		"defaultGainChance" : 0,
-		"gainChance" : {},
+		"defaultGainChance" : 10,
+		"gainChance" : {
+			"castle" : 15,
+			"tower" : 10,
+			"necropolis" : 10,
+			"conflux" : 10
+		},
 		"animation" : {
 			"affect" : [
 				"Man at Arms/spell/stun"
@@ -48,7 +53,7 @@
 
 		"levels" : {
 			"base" : {
-				"description" : "{Stun}\r\n\r\nThe target enemy unit cannot attack or counterattack for 1 turn.",
+				"description" : "{Stun}\r\n\r\nThe target enemy unit cannot act or retaliate for 1 round. Being attacked does not end the stun.",
 				"power" : 10,
 				//				"aiValue" : 17,
 				"range" : "0",
@@ -77,15 +82,15 @@
 				}
 			},
 			"none" : {
-				"description" : "{Stun}\r\n\r\nThe target enemy unit cannot attack or counterattack for 1 turn.",
+				"description" : "{Stun}\r\n\r\nThe target enemy unit cannot act or retaliate for 1 round. Being attacked does not end the stun.",
 				"cost" : 16
 			},
 			"basic" : {
-				"description" : "{Basic Stun}\r\n\r\nThe target enemy unit cannot attack or counterattack for 1 turn",
+				"description" : "{Basic Stun}\r\n\r\nThe target enemy unit cannot act or retaliate for 1 round. Being attacked does not end the stun.",
 				"cost" : 12
 			},
 			"advanced" : {
-				"description" : "{Advanced Stun}\r\n\r\nThe target enemy unit cannot attack or counterattack for 2 turns.",
+				"description" : "{Advanced Stun}\r\n\r\nThe target enemy unit cannot act or retaliate for 2 rounds. Being attacked does not end the stun.",
 				"cost" : 12,
 				"battleEffects" : {
 					"timed" : {
@@ -102,7 +107,7 @@
 				}
 			},
 			"expert" : {
-				"description" : "{Expert Stun}\r\n\r\nThe target enemy unit cannot attack or counterattack for 3 turns.",
+				"description" : "{Expert Stun}\r\n\r\nThe target enemy unit cannot act or retaliate for 3 rounds. Being attacked does not end the stun.",
 				"cost" : 12,
 				"battleEffects" : {
 					"timed" : {

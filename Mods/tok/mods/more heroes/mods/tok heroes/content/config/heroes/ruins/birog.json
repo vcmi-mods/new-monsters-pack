@@ -41,7 +41,7 @@
 		"specialty" : {
 			"bonuses" : {
 				"maxHaste" : {
-					"addInfo" : 3,
+					"addInfo" : 5,
 					"subtype" : "haste",
 					"type" : "SPECIAL_FIXED_VALUE_ENCHANT"
 				}
@@ -51,9 +51,9 @@
 			"biography" : "She fled as a child to live in the forests at the foot of the great mountain calling herself daughter of the breeze. She shaped her youth with the words of the wind and made her learning and skills.",
 			"name" : "Birog",
 			"specialty" : {
-				"description" : "Maxed effect Haste.",
+				"description" : "Haste always grants +5 Speed. Target range and cost depend on mastery.",
 				"name" : "Haste",
-				"tooltip" : "Maxed effect Haste. Starts with Haste."
+				"tooltip" : "Haste: +5 Speed."
 			}
 		}
 	}

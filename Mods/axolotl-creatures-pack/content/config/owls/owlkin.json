@@ -1,5 +1,6 @@
 {
 	"owlkin" : {
+		"description" : "{green|Owlkin}\n\n{gold|Special Abilities:}\nA flying companion that grants +1 luck to its hero and helps good and neutral creatures coexist for army composition morale.",
 		"abilities" : {
 			"flier" : {
 				"type" : "FLYING"

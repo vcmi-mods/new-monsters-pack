@@ -1,5 +1,6 @@
 {
 	"kappaShoya" : {
+		"description" : "{green|Kappa Shoya}\n\n{gold|Special Abilities:}\nAn upgraded Kappa that retains its 40% reduction of spell damage and prevents its targets from retaliating against its attacks.",
 		"abilities" : {
 			"magicResistance" : {
 				"type" : "SPELL_DAMAGE_REDUCTION",

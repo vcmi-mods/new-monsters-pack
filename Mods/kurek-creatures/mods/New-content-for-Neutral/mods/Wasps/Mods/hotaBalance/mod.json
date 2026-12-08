@@ -1,0 +1,20 @@
+{
+	"name" : "HotA Balance - Interference",
+	"description" : "Transfers the class Resistance skill weight to Interference when the HotA skill is enabled.",
+	"author" : "New Monsters Pack QA",
+	"version" : "1.0.0",
+	"modType" : "Compatibility",
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"depends" : [
+		"hota.interference"
+	],
+	"heroClasses" : [
+		"config/interference.json"
+	],
+	"polish" : {
+		"name" : "Balans HotA - Zakłócanie",
+		"description" : "Przenosi wagę Odporności na Zakłócanie, gdy umiejętność HotA jest aktywna."
+	}
+}

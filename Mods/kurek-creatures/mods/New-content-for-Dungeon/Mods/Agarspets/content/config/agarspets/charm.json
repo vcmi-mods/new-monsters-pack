@@ -44,7 +44,8 @@
 				"bonus.MIND_IMMUNITY" : "normal",
 				"bonus.NON_LIVING" : "normal",
 				"bonus.SIEGE_WEAPON" : "absolute",
-				"bonus.UNDEAD" : "normal"
+				"bonus.UNDEAD" : "normal",
+				"bonus.MECHANICAL" : "normal"
 			}
 		},
 		"counters" : {
@@ -85,7 +86,8 @@
 							},
 							"noAttacks" : {
 								"type" : "ADDITIONAL_ATTACK",
-								"val" : -5,
+								"val" : -1,
+								"valueType" : "AT_MOST",
 								"duration" : [
 									"N_TURNS"
 								]

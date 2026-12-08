@@ -51,7 +51,7 @@
 				"subtype" : "stun",
 				"val" : 20,
 				"addInfo" : 2,
-				"description" : "{Advanced Stun}\nThis creature has a 20% chance to stun in melee, disabling enemies for 1 turn.",
+				"description" : "{Advanced Stun}\nThis creature has a 20% chance to stun in melee, disabling enemies for 2 turns.",
 				"icon" : "squires/spell/Stunbonus2.png"
 			},
 			"immuneToStun" : {
@@ -306,7 +306,7 @@
 				"bonus" : {
 					"type" : "FEARFUL",
 					"valueType" : "AT_MOST",
-					"description" : "PLACEHOLDER",
+					"description" : "{Fearless}\nImmune to fear.",
 					"val" : 0
 				},
 

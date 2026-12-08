@@ -1,5 +1,6 @@
 {
 	"acpsphinx" : {
+		"description" : "{green|Royal Sphinx}\n\n{gold|Special Abilities:}\nA flying guardian of the sands. Royal Sphinxes are immune to Fear, have at least +1 morale, and have a 75% chance to petrify their target after attacking. They remove their hero's sand movement penalty.",
 		"abilities" : {
 			"morale" : {
 				"type" : "MORALE",
@@ -137,34 +138,6 @@
 					85,
 					90,
 					95
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "FEARFUL",
-					"val" : 10,
-					"propagator" : "BATTLE_WIDE",
-					"propagationUpdater" : "BONUS_OWNER_UPDATER",
-					"description" : "PLACEHOLDER",
-					"limiters" : [
-						"OPPOSITE_SIDE",
-						{
-							"type" : "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType" : "LIVING"
-						}
-					]
-				},
-				"values" : [
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					true
 				]
 			},
 			{

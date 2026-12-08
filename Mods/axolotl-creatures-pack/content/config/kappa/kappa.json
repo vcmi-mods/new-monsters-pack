@@ -1,5 +1,6 @@
 {
 	"kappa" : {
+		"description" : "{green|Kappa}\n\n{gold|Special Abilities:}\nA resilient creature that takes 40% less damage from damaging spells.",
 		"abilities" : {
 			"magicResistance" : {
 				"type" : "SPELL_DAMAGE_REDUCTION",

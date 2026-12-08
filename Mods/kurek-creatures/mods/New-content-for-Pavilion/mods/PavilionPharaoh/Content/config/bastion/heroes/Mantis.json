@@ -2,17 +2,15 @@
 	"mantis" : {
 		"class" : "embalmer",
 		"female" : false,
-
 		"texts" : {
 			"name" : "Mantis",
 			"biography" : "He hails from Bracada and graduated from the prestigious Academy of Mages, where he specialized in the intricate and ancient desert aspects of earth magic. Driven by an insatiable thirst for knowledge and power, he left his hometown after a few years to seek out more potent and elusive forms of magic. The mystical allure of the desert cities captivated him, and he chose to settle there. Immersed in the enigmatic and harsh landscapes, he honed his magical abilities to new heights, delving deep into the secrets of the sands and the earth. His journey through the deserts not only enhanced his powers but also transformed him into a mage of formidable skill and wisdom.",
 			"specialty" : {
-				"description" : "Casts more quicksand pools on the battlefield.",
+				"description" : "Creates one additional quicksand patch per 3 hero levels, if enough free hexes remain.",
 				"tooltip" : "Spell Bonus: Quicksand",
 				"name" : "Quicksand Master"
 			}
 		},
-
 		"images" : {
 			"specialtySmall" : "bastion/heroes/Mantis/32quicksand.bmp",
 			"specialtyLarge" : "bastion/heroes/Mantis/44quicksand.bmp",
@@ -22,7 +20,6 @@
 		"spellbook" : [
 			"quicksand"
 		],
-
 		"army" : [
 			{
 				"creature" : "whipper",
@@ -49,14 +46,15 @@
 		"specialty" : {
 			"bonuses" : {
 				"patchCountBonus" : {
-					"subtype" : "quicksand",
-					"type" : "SPECIAL_SPELL_LEV",
+					"type" : "NONE",
+					"stacking" : "mantis.quicksand.extraPatches",
+					"hidden" : true,
+					"val" : 1,
 					"updater" : {
 						"type" : "GROWS_WITH_LEVEL",
 						"valPer20" : 20,
 						"stepSize" : 3
-					},
-					"val" : 1
+					}
 				}
 			}
 		}

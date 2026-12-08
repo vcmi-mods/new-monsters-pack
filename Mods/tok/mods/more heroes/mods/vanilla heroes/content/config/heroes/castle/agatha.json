@@ -42,9 +42,9 @@
 			"biography" : "",
 			"name" : "Agatha",
 			"specialty" : {
-				"description" : "{Angel}\n",
+				"description" : "{Angel}\nAngels and Archangels gain +1 Speed and +5% base Attack and Defense for each 7 hero levels, rounded up to whole stat points.",
 				"name" : "Angel",
-				"tooltip" : ""
+				"tooltip" : "Creature bonus: Angel"
 			}
 		}
 	}

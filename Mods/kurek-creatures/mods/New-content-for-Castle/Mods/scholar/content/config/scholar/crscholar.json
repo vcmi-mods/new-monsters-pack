@@ -18,7 +18,7 @@
 				"propagator" : "HERO",
 				"type" : "LEARN_MEETING_SPELL_LIMIT",
 				"val" : 4,
-				"valueType" : "BASE_NUMBER",
+				"valueType" : "AT_LEAST",
 				"description" : "{Expert Scholar}\nExpert Scholar lets heroes trade any spells up to level 4 between their spell books.",
 				"icon" : "iconsBig/scholarbonus.png"
 			}

@@ -40,6 +40,11 @@
 					"updater" : "TIMES_HERO_LEVEL",
 					"val" : 5,
 					"valueType" : "ADDITIVE_VALUE"
+				},
+				"waspSwarmAccess" : {
+					"type" : "SPELL",
+					"subtype" : "waspswarmability",
+					"val" : 0
 				}
 			}
 		},

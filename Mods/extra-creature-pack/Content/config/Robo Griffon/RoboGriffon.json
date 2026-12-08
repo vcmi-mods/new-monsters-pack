@@ -1,5 +1,62 @@
 {
 	"expRoboGriffon" : {
+		"description" : "{green|Robo Griffon}\n\n{gold|Special Abilities:}\nA flying mechanical griffon immune to Slow.",
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACK_HEALTH",
+					"valueType" : "PERCENT_TO_BASE"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					5,
+					5,
+					5,
+					5,
+					5,
+					10
+				]
+			}
+		],
 		"name" : {
 			"plural" : "Robo Griffons",
 			"singular" : "Robo Griffon"
@@ -52,16 +109,12 @@
 				"type" : "FLYING"
 			},
 			"nonliving" : {
-				"type" : "NON_LIVING",
+				"type" : "MECHANICAL",
 				"icon" : "iconsBig/cyberabo2.png"
 			},
 			"spellimmunityslow" : {
 				"type" : "SPELL_IMMUNITY",
 				"subtype" : "slow"
-			},
-			"spellimmunityquick" : {
-				"type" : "SPELL_IMMUNITY",
-				"subtype" : "quicksand"
 			}
 		}
 	}

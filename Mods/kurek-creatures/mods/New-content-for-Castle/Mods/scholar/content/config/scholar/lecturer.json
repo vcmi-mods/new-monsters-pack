@@ -20,7 +20,7 @@
 				"propagator" : "HERO",
 				"type" : "LEARN_MEETING_SPELL_LIMIT",
 				"val" : 4,
-				"valueType" : "BASE_NUMBER",
+				"valueType" : "AT_LEAST",
 				"description" : "{Expert Scholar}\nExpert Scholar lets heroes trade any spells up to level 4 between their spell books.",
 				"icon" : "iconsBig/scholarbonus.png"
 			},
@@ -28,8 +28,8 @@
 			"giveswisdom" : {
 				"propagator" : "HERO",
 				"type" : "MAX_LEARNABLE_SPELL_LEVEL",
-				"val" : 3,
-				"valueType" : "BASE_NUMBER",
+				"val" : 5,
+				"valueType" : "AT_LEAST",
 				"icon" : "iconsBig/wisdombonus.png",
 				"description" : "{Shares Expert Wisdom}\nExpert Wisdom allows your hero to learn fifth level spells."
 			},

@@ -1,0 +1,13 @@
+{
+	"orangeSelfClone" : {
+		"implements" : "battleEvent",
+		"script" : "battleEvent/orangeSelfClone",
+		"patches" : [],
+		"priority" : 0,
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : "{Self Clone}\n${val}% chance to clone itself before its first strike in an attack action, if it has no living clone. Does not trigger on counterattacks."
+	}
+}

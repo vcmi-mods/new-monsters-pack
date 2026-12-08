@@ -1,5 +1,6 @@
 {
 	"serpentineAlpha" : {
+		"description" : "{green|Serpentine Alpha}\n\n{gold|Special Abilities:}\nAn upgraded Serpentine that retains its Fear immunity, two-hex breath and swamp travel bonus. It has the King III trait (susceptible to Expert Slayer) and a 25% chance to deal double damage.",
 		"abilities" : {
 			"fearless" : {
 				"type" : "FEARFUL",
@@ -120,7 +121,7 @@
 				"bonus" : {
 					"type" : "SPELL_AFTER_ATTACK",
 					"subtype" : "implosion",
-					"addInfo" : 1000
+					"addInfo" : [ 3, 0, -1 ]
 				},
 				"values" : [
 					10,

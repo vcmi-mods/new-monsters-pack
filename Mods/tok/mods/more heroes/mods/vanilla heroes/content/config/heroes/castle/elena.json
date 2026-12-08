@@ -42,9 +42,9 @@
 			"biography" : "",
 			"name" : "Elena",
 			"specialty" : {
-				"description" : "{Pikeman}\n",
+				"description" : "{Pikeman}\nPikemen and Halberdiers gain +1 Speed and +5% base Attack and Defense for each 1 hero level, rounded up to whole stat points.",
 				"name" : "Pikeman",
-				"tooltip" : ""
+				"tooltip" : "Creature bonus: Pikeman"
 			}
 		}
 	}

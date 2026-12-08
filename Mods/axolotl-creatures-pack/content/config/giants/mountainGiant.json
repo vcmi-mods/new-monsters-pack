@@ -1,5 +1,6 @@
 {
 	"mountainGiant" : {
+		"description" : "{green|Mountain Giant}\n\n{gold|Special Abilities:}\nA stronger giant immune to mind spells. Its attacks ignore 35% of the target's defence, it has an additional point of speed and grants its hero 6 additional sight radius.",
 		"abilities" : {
 			"sightSeer" : {
 				"type" : "SIGHT_RADIUS",

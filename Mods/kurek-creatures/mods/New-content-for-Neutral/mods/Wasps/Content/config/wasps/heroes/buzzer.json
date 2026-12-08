@@ -33,9 +33,9 @@
 		"specialty" : {
 			"bonuses" : {
 				"maxwaspsentry" : {
-					"addInfo" : 3,
+					"type" : "SPELL",
 					"subtype" : "summonwaspsentry",
-					"type" : "SPECIAL_FIXED_VALUE_ENCHANT"
+					"val" : 3
 				}
 			}
 		},

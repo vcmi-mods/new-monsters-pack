@@ -1,5 +1,6 @@
 {
 	"wyrmFish" : {
+		"description" : "{green|Wyrmfish}\n\n{gold|Special Abilities:}\nA flying aquatic dragon that grants its hero 600 additional sea movement points. Wyrmfish take no damage from Water Magic and can be upgraded into Dragonfish.",
 		"abilities" : {
 			"dragonNature" : {
 				"type" : "DRAGON_NATURE"
@@ -12,7 +13,8 @@
 				"subtype" : "heroMovementSea",
 				"type" : "MOVEMENT",
 				"val" : 600,
-				"valueType" : "ADDITIVE_VALUE"
+				"valueType" : "ADDITIVE_VALUE",
+				"propagator" : "HERO"
 			},
 			"waterImmunity" : {
 				"type" : "SPELL_DAMAGE_REDUCTION",
