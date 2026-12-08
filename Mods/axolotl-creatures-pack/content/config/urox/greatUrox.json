@@ -1,5 +1,6 @@
 {
 	"greatUrox" : {
+		"description" : "{green|Great Urox}\n\n{gold|Special Abilities:}\nA stronger Urox whose charge gains 5% damage per hex. It ignores 20% of the target's defence, takes 30% less melee damage and gains 6 additional defence when defending.",
 		"abilities" : {
 			"enemyDefenceReduction" : {
 				"type" : "ENEMY_DEFENCE_REDUCTION",
@@ -11,15 +12,12 @@
 				"val" : 30
 			},
 			"JOUSTING" : {
-				"type" : "JOUSTING"
-			},
-			"generalAttackReduction" : {
-				"type" : "GENERAL_ATTACK_REDUCTION",
-				"val" : 80
+				"type" : "JOUSTING",
+				"val" : 5
 			},
 			"defensiveStance" : {
 				"type" : "DEFENSIVE_STANCE",
-				"val" : 80
+				"val" : 6
 			}
 		},
 		"stackExperience" : [

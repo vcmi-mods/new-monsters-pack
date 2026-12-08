@@ -1,5 +1,62 @@
 {
 	"raDwarfsaboteur" : {
+		"description" : "{green|Dwarf Saboteur}\n\n{gold|Special Abilities:}\nA dwarf with 24 shots and 20% magic resistance. Its ranged attacks have a Fireball-like area effect, and it suffers no melee damage penalty.",
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACK_HEALTH",
+					"valueType" : "PERCENT_TO_BASE"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					5,
+					5,
+					5,
+					5,
+					5,
+					10
+				]
+			}
+		],
 		"name" : {
 			"plural" : "Dwarf Saboteurs",
 			"singular" : "Dwarf Saboteur"

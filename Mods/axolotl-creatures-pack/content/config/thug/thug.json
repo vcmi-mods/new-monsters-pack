@@ -1,5 +1,6 @@
 {
 	"acpThug" : {
+		"description" : "{green|Thug}\n\n{gold|Special Abilities:}\nA rough mercenary with a talent for reconnaissance and disrupting enemy spellcasting. Grants its hero Visions for heroes and towns (range multiplier 3) and imposes a level-1 limit on enemy spellcasting.",
 		"abilities" : {
 			"visionsHeroes" : {
 				"type" : "VISIONS",

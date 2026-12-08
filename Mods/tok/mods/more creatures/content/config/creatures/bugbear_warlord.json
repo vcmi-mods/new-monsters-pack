@@ -1,5 +1,62 @@
 {
 	"cr_bugbear_warlord" : {
+		"description" : "{green|Bugbear Warlord}\n\n{gold|Special Abilities:}\nAn upgraded Bugbear with Darkvision and First Strike. It retaliates before an incoming melee attack when able, and is immune to Blind even with the Orb of Vulnerability present.",
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACK_HEALTH",
+					"valueType" : "PERCENT_TO_BASE"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					5,
+					5,
+					5,
+					5,
+					5,
+					10
+				]
+			}
+		],
 		"name" : {
 			"singular" : "Bugbear Warlord",
 			"plural" : "Bugbear Warlords"
@@ -36,9 +93,12 @@
 		"doubleWide" : false,
 		"abilities" : {
 			"fast" : {
+				"description" : "{First Strike}\nRetaliates before a melee attack if able to retaliate.",
+				"subtype" : "damageTypeMelee",
 				"type" : "FIRST_STRIKE"
 			},
 			"darkvision" : {
+				"description" : "{Darkvision}\nImmune to Blind, even when the Orb of Vulnerability is present.",
 				"type" : "SPELL_IMMUNITY",
 				"subtype" : "blind",
 				"addInfo" : 1

@@ -1,5 +1,6 @@
 {
 	"acpBrownie" : {
+		"description" : "{green|Brownie}\n\n{gold|Special Abilities:}\nA mischievous neutral creature that reduces enemy luck by 1. Its attacks have a 50% chance to inflict Degradation, weakening susceptible machines and magically animated creatures.",
 		"name" : {
 			"plural" : "Brownies",
 			"singular" : "Brownie"

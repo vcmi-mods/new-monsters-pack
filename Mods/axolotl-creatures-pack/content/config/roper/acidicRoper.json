@@ -1,5 +1,6 @@
 {
 	"acidicRoper" : {
+		"description" : "{green|Acidic Roper}\n\n{gold|Special Abilities:}\nAn upgraded Roper with the same binding and defensive abilities. Its attacks also have a 50% chance to deal additional acid breath damage.",
 		"abilities" : {
 			"binds" : {
 				"type" : "SPELL_AFTER_ATTACK",

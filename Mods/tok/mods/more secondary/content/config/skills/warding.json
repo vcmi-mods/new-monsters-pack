@@ -1,7 +1,7 @@
 {
 	"warding" : {
 		"name" : "Warding",
-		"specialty" : [], // generic specialty not applicable
+		"specialty" : [],
 		"gainChance" : {
 			"might" : 0,
 			"magic" : 3
@@ -13,16 +13,12 @@
 				"large" : "skills/warding/wardingLargeBasic.png",
 				"scenarioBonus" : "skills/warding/blank.png"
 			},
-			"description" : "{Basic Warding}\n\nCreatures are enchanted with Magic Mirror (25%).",
+			"description" : "{Basic Warding}\n\nYour creatures have at least a 25% chance to reflect eligible hostile spells. This permanent skill bonus cannot be dispelled.",
 			"effects" : {
 				"enchanted" : {
-					"type" : "BATTLE_EVENT_TRIGGER",
-					"val" : 22,
-					"subtype" : "enchanted",
-					"addInfo" : {
-						"spell" : "magicMirror",
-						"massive" : true
-					}
+					"type" : "MAGIC_MIRROR",
+					"valueType" : "AT_LEAST",
+					"val" : 25
 				}
 			}
 		},
@@ -33,16 +29,12 @@
 				"large" : "skills/warding/wardingLargeAdvanced.png",
 				"scenarioBonus" : "skills/warding/blank.png"
 			},
-			"description" : "{Advanced Warding}\n\nCreatures are enchanted with Magic Mirror (50%).",
+			"description" : "{Advanced Warding}\n\nYour creatures have at least a 50% chance to reflect eligible hostile spells. This permanent skill bonus cannot be dispelled.",
 			"effects" : {
 				"enchanted" : {
-					"type" : "BATTLE_EVENT_TRIGGER",
-					"val" : 47,
-					"subtype" : "enchanted",
-					"addInfo" : {
-						"spell" : "magicMirror",
-						"massive" : true
-					}
+					"type" : "MAGIC_MIRROR",
+					"valueType" : "AT_LEAST",
+					"val" : 50
 				}
 			}
 		},
@@ -53,16 +45,12 @@
 				"large" : "skills/warding/wardingLargeExpert.png",
 				"scenarioBonus" : "skills/warding/blank.png"
 			},
-			"description" : "{Expert Warding}\n\nCreatures are enchanted with Magic Mirror (75%).",
+			"description" : "{Expert Warding}\n\nYour creatures have at least a 75% chance to reflect eligible hostile spells. This permanent skill bonus cannot be dispelled.",
 			"effects" : {
 				"enchanted" : {
-					"type" : "BATTLE_EVENT_TRIGGER",
-					"val" : 72,
-					"subtype" : "enchanted",
-					"addInfo" : {
-						"spell" : "magicMirror",
-						"massive" : true
-					}
+					"type" : "MAGIC_MIRROR",
+					"valueType" : "AT_LEAST",
+					"val" : 75
 				}
 			}
 		}

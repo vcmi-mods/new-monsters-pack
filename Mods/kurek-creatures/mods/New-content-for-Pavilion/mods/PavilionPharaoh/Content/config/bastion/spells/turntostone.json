@@ -177,7 +177,7 @@
 			"earth" : true
 		},
 		"sounds" : {
-			"cast" : "bastion/turntostone.wav"
+			"cast" : "PARALYZE"
 		},
 		"targetCondition" : {
 			"noneOf" : {

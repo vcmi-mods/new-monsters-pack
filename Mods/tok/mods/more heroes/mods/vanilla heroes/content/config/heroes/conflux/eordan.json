@@ -36,9 +36,9 @@
 		"specialty" : {
 			"bonuses" : {
 				"maxEarthElemental" : {
-					"addInfo" : 3,
+					"type" : "SPELL",
 					"subtype" : "spell.earthElemental",
-					"type" : "SPECIAL_FIXED_VALUE_ENCHANT"
+					"val" : 3
 				}
 			}
 		},
@@ -46,9 +46,9 @@
 			"biography" : "",
 			"name" : "Eordan",
 			"specialty" : {
-				"description" : "{Earth Elemental}\n",
-				"name" : "Earth Elemental",
-				"tooltip" : ""
+				"description" : "{Summon Earth Elementals}\nAlways casts this spell at Expert mastery.",
+				"name" : "Summon Earth Elementals",
+				"tooltip" : "Expert Summon Earth Elementals"
 			}
 		}
 	}

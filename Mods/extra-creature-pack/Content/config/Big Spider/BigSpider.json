@@ -1,5 +1,62 @@
 {
 	"expBigspider" : {
+		"description" : "{green|Big Spider}\n\n{gold|Special Abilities:}\nA large spider whose attacks have a 20% chance to paralyse their target.",
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACK_HEALTH",
+					"valueType" : "PERCENT_TO_BASE"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					5,
+					5,
+					5,
+					5,
+					5,
+					10
+				]
+			}
+		],
 		"name" : {
 			"plural" : "Big Spiders",
 			"singular" : "Big Spider"

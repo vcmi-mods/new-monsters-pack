@@ -1,5 +1,62 @@
 {
 	"expGroundDalek" : {
+		"description" : "{green|Ground Dalek}\n\n{gold|Special Abilities:}\nAn upgraded mechanical ranged creature that can fly in battle. Its life-draining attacks recover health through a 100% life drain effect against eligible targets.",
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACK_HEALTH",
+					"valueType" : "PERCENT_TO_BASE"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					5,
+					5,
+					5,
+					5,
+					5,
+					10
+				]
+			}
+		],
 		"advMapAmount" : {
 			"max" : 8,
 			"min" : 5

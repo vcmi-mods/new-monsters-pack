@@ -1,5 +1,62 @@
 {
 	"expGiantDragon" : {
+		"description" : "{green|Giant Dragon}\n\n{gold|Special Abilities:}\nA mighty dragon immune to Fear and unaffected by morale. Enemy living stacks have a 10% chance to lose their turn through Fear. It has 50% magic resistance, immunity to spells of levels 1–3 and a three-headed melee attack.",
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACK_HEALTH",
+					"valueType" : "PERCENT_TO_BASE"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					2,
+					2,
+					2,
+					2,
+					2,
+					5
+				]
+			}
+		],
 		"name" : {
 			"plural" : "Giant Dragons",
 			"singular" : "Giant Dragon"

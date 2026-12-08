@@ -74,7 +74,8 @@
 				//"spells" : ["Haste", "Slow", "bless"]
 			},
 			"ADDITIONALATTACK" : {
-				"type" : "ADDITIONAL_ATTACK"
+				"type" : "ADDITIONAL_ATTACK",
+				"val" : 1
 			},
 			"spellpoints" : {
 				"type" : "CASTS",

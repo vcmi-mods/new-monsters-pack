@@ -1,5 +1,62 @@
 {
 	"raDwarfberserk" : {
+		"description" : "{green|Dwarfs Berserk}\n\n{gold|Special Abilities:}\nAn aggressive dwarf with two attacks, First Strike and 20% magic resistance. When able to retaliate, it can strike before an incoming melee attack.",
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACK_HEALTH",
+					"valueType" : "PERCENT_TO_BASE"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					5,
+					5,
+					5,
+					5,
+					5,
+					10
+				]
+			}
+		],
 		"name" : {
 			"plural" : "Dwarfs Berserks",
 			"singular" : "Dwarfs Berserk"

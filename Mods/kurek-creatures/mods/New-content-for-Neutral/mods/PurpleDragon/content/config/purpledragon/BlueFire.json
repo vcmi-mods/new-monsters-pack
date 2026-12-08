@@ -41,7 +41,7 @@
 				"range" : "0",
 				"power" : 10,
 				//                "aiValue" : 70,
-				"description" : "Deals 100 fire damage over 2 turns.",
+				"description" : "Deals 50 fire damage at the start of each of the next 2 rounds. Prevents standard healing and resurrection spells and First Aid while active. Dispel can remove the burn.",
 				"targetModifier" : {
 					"smart" : true
 				}
@@ -51,7 +51,7 @@
 				"range" : "0",
 				"power" : 10,
 				//               "aiValue" : 70,
-				"description" : "Deals 100 fire damage over 2 turns.",
+				"description" : "Deals 50 fire damage at the start of each of the next 2 rounds. Prevents standard healing and resurrection spells and First Aid while active. Dispel can remove the burn.",
 				"battleEffects" : {
 					"curse" : {
 						"type" : "core:timed",
@@ -59,13 +59,51 @@
 						"bonus" : {
 							"harm" : {
 								"type" : "BATTLE_EVENT_TRIGGER",
-								"subtype" : "enchanted",
-								"addInfo" : {
-									"spell" : "bluefiredamageeffect"
-								},
-								"val" : 0,
+								"subtype" : "blueFireTick",
+								"val" : 50,
 								"duration" : "N_TURNS",
-								"turns" : 2
+								"turns" : 3,
+								"hidden" : true
+							},
+							"block_cure" : {
+								"type" : "SPELL_IMMUNITY",
+								"subtype" : "core:cure",
+								"addInfo" : 1,
+								"duration" : "N_TURNS",
+								"turns" : 3,
+								"hidden" : true
+							},
+							"block_resurrection" : {
+								"type" : "SPELL_IMMUNITY",
+								"subtype" : "core:resurrection",
+								"addInfo" : 1,
+								"duration" : "N_TURNS",
+								"turns" : 3,
+								"hidden" : true
+							},
+							"block_animateDead" : {
+								"type" : "SPELL_IMMUNITY",
+								"subtype" : "core:animateDead",
+								"addInfo" : 1,
+								"duration" : "N_TURNS",
+								"turns" : 3,
+								"hidden" : true
+							},
+							"block_firstAid" : {
+								"type" : "SPELL_IMMUNITY",
+								"subtype" : "core:firstAid",
+								"addInfo" : 1,
+								"duration" : "N_TURNS",
+								"turns" : 3,
+								"hidden" : true
+							},
+							"block_sacrifice" : {
+								"type" : "SPELL_IMMUNITY",
+								"subtype" : "core:sacrifice",
+								"addInfo" : 1,
+								"duration" : "N_TURNS",
+								"turns" : 3,
+								"hidden" : true
 							}
 						}
 					}
@@ -76,7 +114,7 @@
 				"range" : "0",
 				"power" : 10,
 				//                "aiValue" : 70,
-				"description" : "Deals 100 fire damage over 2 turns.",
+				"description" : "Deals 50 fire damage at the start of each of the next 2 rounds. Prevents standard healing and resurrection spells and First Aid while active. Dispel can remove the burn.",
 				"battleEffects" : {
 					"curse" : {
 						"type" : "core:timed",
@@ -84,13 +122,51 @@
 						"bonus" : {
 							"harm" : {
 								"type" : "BATTLE_EVENT_TRIGGER",
-								"subtype" : "enchanted",
-								"addInfo" : {
-									"spell" : "bluefiredamageeffect"
-								},
-								"val" : 0,
+								"subtype" : "blueFireTick",
+								"val" : 50,
 								"duration" : "N_TURNS",
-								"turns" : 2
+								"turns" : 3,
+								"hidden" : true
+							},
+							"block_cure" : {
+								"type" : "SPELL_IMMUNITY",
+								"subtype" : "core:cure",
+								"addInfo" : 1,
+								"duration" : "N_TURNS",
+								"turns" : 3,
+								"hidden" : true
+							},
+							"block_resurrection" : {
+								"type" : "SPELL_IMMUNITY",
+								"subtype" : "core:resurrection",
+								"addInfo" : 1,
+								"duration" : "N_TURNS",
+								"turns" : 3,
+								"hidden" : true
+							},
+							"block_animateDead" : {
+								"type" : "SPELL_IMMUNITY",
+								"subtype" : "core:animateDead",
+								"addInfo" : 1,
+								"duration" : "N_TURNS",
+								"turns" : 3,
+								"hidden" : true
+							},
+							"block_firstAid" : {
+								"type" : "SPELL_IMMUNITY",
+								"subtype" : "core:firstAid",
+								"addInfo" : 1,
+								"duration" : "N_TURNS",
+								"turns" : 3,
+								"hidden" : true
+							},
+							"block_sacrifice" : {
+								"type" : "SPELL_IMMUNITY",
+								"subtype" : "core:sacrifice",
+								"addInfo" : 1,
+								"duration" : "N_TURNS",
+								"turns" : 3,
+								"hidden" : true
 							}
 						}
 					}
@@ -101,7 +177,7 @@
 				"range" : "0",
 				"power" : 10,
 				//               "aiValue" : 70,
-				"description" : "Deals 100 fire damage over 2 turns.",
+				"description" : "Deals 50 fire damage at the start of each of the next 2 rounds. Prevents standard healing and resurrection spells and First Aid while active. Dispel can remove the burn.",
 				"battleEffects" : {
 					"curse" : {
 						"type" : "core:timed",
@@ -109,13 +185,51 @@
 						"bonus" : {
 							"harm" : {
 								"type" : "BATTLE_EVENT_TRIGGER",
-								"subtype" : "enchanted",
-								"addInfo" : {
-									"spell" : "bluefiredamageeffect"
-								},
-								"val" : 0,
+								"subtype" : "blueFireTick",
+								"val" : 50,
 								"duration" : "N_TURNS",
-								"turns" : 2
+								"turns" : 3,
+								"hidden" : true
+							},
+							"block_cure" : {
+								"type" : "SPELL_IMMUNITY",
+								"subtype" : "core:cure",
+								"addInfo" : 1,
+								"duration" : "N_TURNS",
+								"turns" : 3,
+								"hidden" : true
+							},
+							"block_resurrection" : {
+								"type" : "SPELL_IMMUNITY",
+								"subtype" : "core:resurrection",
+								"addInfo" : 1,
+								"duration" : "N_TURNS",
+								"turns" : 3,
+								"hidden" : true
+							},
+							"block_animateDead" : {
+								"type" : "SPELL_IMMUNITY",
+								"subtype" : "core:animateDead",
+								"addInfo" : 1,
+								"duration" : "N_TURNS",
+								"turns" : 3,
+								"hidden" : true
+							},
+							"block_firstAid" : {
+								"type" : "SPELL_IMMUNITY",
+								"subtype" : "core:firstAid",
+								"addInfo" : 1,
+								"duration" : "N_TURNS",
+								"turns" : 3,
+								"hidden" : true
+							},
+							"block_sacrifice" : {
+								"type" : "SPELL_IMMUNITY",
+								"subtype" : "core:sacrifice",
+								"addInfo" : 1,
+								"duration" : "N_TURNS",
+								"turns" : 3,
+								"hidden" : true
 							}
 						}
 					}
@@ -126,7 +240,7 @@
 				"range" : "0",
 				"power" : 10,
 				//               "aiValue" : 70,
-				"description" : "Deals 100 fire damage over 2 turns.",
+				"description" : "Deals 50 fire damage at the start of each of the next 2 rounds. Prevents standard healing and resurrection spells and First Aid while active. Dispel can remove the burn.",
 				"battleEffects" : {
 					"curse" : {
 						"type" : "core:timed",
@@ -134,13 +248,51 @@
 						"bonus" : {
 							"harm" : {
 								"type" : "BATTLE_EVENT_TRIGGER",
-								"subtype" : "enchanted",
-								"addInfo" : {
-									"spell" : "bluefiredamageeffect"
-								},
-								"val" : 0,
+								"subtype" : "blueFireTick",
+								"val" : 50,
 								"duration" : "N_TURNS",
-								"turns" : 2
+								"turns" : 3,
+								"hidden" : true
+							},
+							"block_cure" : {
+								"type" : "SPELL_IMMUNITY",
+								"subtype" : "core:cure",
+								"addInfo" : 1,
+								"duration" : "N_TURNS",
+								"turns" : 3,
+								"hidden" : true
+							},
+							"block_resurrection" : {
+								"type" : "SPELL_IMMUNITY",
+								"subtype" : "core:resurrection",
+								"addInfo" : 1,
+								"duration" : "N_TURNS",
+								"turns" : 3,
+								"hidden" : true
+							},
+							"block_animateDead" : {
+								"type" : "SPELL_IMMUNITY",
+								"subtype" : "core:animateDead",
+								"addInfo" : 1,
+								"duration" : "N_TURNS",
+								"turns" : 3,
+								"hidden" : true
+							},
+							"block_firstAid" : {
+								"type" : "SPELL_IMMUNITY",
+								"subtype" : "core:firstAid",
+								"addInfo" : 1,
+								"duration" : "N_TURNS",
+								"turns" : 3,
+								"hidden" : true
+							},
+							"block_sacrifice" : {
+								"type" : "SPELL_IMMUNITY",
+								"subtype" : "core:sacrifice",
+								"addInfo" : 1,
+								"duration" : "N_TURNS",
+								"turns" : 3,
+								"hidden" : true
 							}
 						}
 					}

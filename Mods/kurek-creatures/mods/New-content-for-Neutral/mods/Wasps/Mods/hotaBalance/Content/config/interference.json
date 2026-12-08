@@ -1,0 +1,8 @@
+{
+	"new-monsters-pack.kurek-creatures.new-content-for-neutral.wasps:hiveruler" : {
+		"secondarySkills" : {
+			"resistance" : 0,
+			"hota.interference:interference" : 8
+		}
+	}
+}

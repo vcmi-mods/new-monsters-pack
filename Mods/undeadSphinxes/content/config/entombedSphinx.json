@@ -1,5 +1,6 @@
 {
 	"entombedSphinx" : {
+		"description" : "{green|Entombed Sphinx}\n\n{gold|Special Abilities:}\nA flying undead sphinx. Its attacks have a 10% chance to transmute a surviving living enemy stack into Cursed Mummies without changing its surviving creature count.",
 		"name" : {
 			"plural" : "Entombed Sphinxes",
 			"singular" : "Entombed Sphinx"

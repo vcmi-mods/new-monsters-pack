@@ -22,8 +22,8 @@
 			"dispel"
 		],
 		"images" : {
-			"large" : "heroes/tower/marlon_l.bmp",
-			"small" : "heroes/tower/marlon_s.bmp",
+			"large" : "heroes/tower/marlon_l.png",
+			"small" : "heroes/tower/marlon_s.png",
 			"specialtyLarge" : "heroes/tower/marlon_sl.png",
 			"specialtySmall" : "heroes/tower/marlon_ss.png"
 		},
@@ -44,8 +44,8 @@
 			"biography" : "",
 			"name" : "Marlon",
 			"specialty" : {
-				"description" : "Receives a 5% per level bonus to Sorcery skill.",
-				"tooltip" : "Secondary Skill Bonus: Sorcery",
+				"description" : "Increases the effect of the Sorcery secondary skill by 5% per hero level.",
+				"tooltip" : "Secondary skill bonus: Sorcery",
 				"name" : "Sorcery"
 			}
 		}

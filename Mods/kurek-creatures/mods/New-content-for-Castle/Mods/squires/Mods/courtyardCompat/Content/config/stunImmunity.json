@@ -1,0 +1,10 @@
+{
+	"new-monsters-pack.kurek-creatures.new-content-for-castle.squires:cmanatarms" : {
+		"abilities" : {
+			"immuneToCourtyardStun" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "courtyard:stunAbility"
+			}
+		}
+	}
+}

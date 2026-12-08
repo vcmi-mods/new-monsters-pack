@@ -20,10 +20,10 @@
 		"female" : true,
 		"class" : "planeswalker",
 		"images" : {
-			"large" : "heroes/conflux/pandora_l.png",
-			"small" : "heroes/conflux/pandora_s.png",
-			"specialtyLarge" : "heroes/conflux/pandora_sl.png",
-			"specialtySmall" : "heroes/conflux/pandora_ss.png"
+			"large" : "heroes/conflux/pandora_l.bmp",
+			"small" : "heroes/conflux/pandora_s.bmp",
+			"specialtyLarge" : "heroes/conflux/pandora_sl.bmp",
+			"specialtySmall" : "heroes/conflux/pandora_ss.bmp"
 		},
 		"skills" : [
 			{
@@ -42,7 +42,7 @@
 			"biography" : "",
 			"name" : "Pandora",
 			"specialty" : {
-				"description" : "{Phoenix}\r\n\r\nIncreases Speed of any Firebird and Phoenix by 1 and their Attack and Defense skills by 5% for every 7 levels.",
+				"description" : "{Phoenix}\nFirebirds and Phoenixes gain +1 Speed and +5% base Attack and Defense for each 7 hero levels, rounded up to whole stat points.",
 				"name" : "Phoenix",
 				"tooltip" : "Creature bonus: Phoenix"
 			}

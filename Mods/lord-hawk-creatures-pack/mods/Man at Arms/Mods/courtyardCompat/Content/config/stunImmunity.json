@@ -1,0 +1,10 @@
+{
+	"new-monsters-pack.lord-hawk-creatures-pack.man at arms:manAtArms" : {
+		"abilities" : {
+			"immuneToCourtyardStun" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "courtyard:stunAbility"
+			}
+		}
+	}
+}

@@ -1,5 +1,6 @@
 {
 	"acpYeti" : {
+		"description" : "{green|Yeti}\n\n{gold|Special Abilities:}\nA formidable creature of the cold. Enemy living stacks may lose their turn through Fear (15%), and enemy luck is reduced by 1. Yetis take no damage from Water Magic, but suffer 35% extra damage from Fireball, Inferno and Fire Wall. They can cast Advanced Stone Gaze twice per battle and have at least +1 morale.",
 		"abilities" : {
 			"morale" : {
 				"type" : "MORALE",

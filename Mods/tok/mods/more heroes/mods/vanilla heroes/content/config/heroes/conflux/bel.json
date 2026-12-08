@@ -3,18 +3,18 @@
 		"army" : [
 			{
 				"creature" : "fireElemental",
-				"max" : 10,
-				"min" : 5
+				"min" : 2,
+				"max" : 3
 			},
 			{
 				"creature" : "fireElemental",
-				"max" : 10,
-				"min" : 5
+				"min" : 2,
+				"max" : 3
 			},
 			{
 				"creature" : "fireElemental",
-				"max" : 10,
-				"min" : 5
+				"min" : 2,
+				"max" : 3
 			}
 		],
 		"class" : "elementalist",
@@ -36,9 +36,9 @@
 		"specialty" : {
 			"bonuses" : {
 				"maxEarthElemental" : {
-					"addInfo" : 3,
+					"type" : "SPELL",
 					"subtype" : "spell.fireElemental",
-					"type" : "SPECIAL_FIXED_VALUE_ENCHANT"
+					"val" : 3
 				}
 			}
 		},
@@ -46,9 +46,9 @@
 			"biography" : "",
 			"name" : "Bel",
 			"specialty" : {
-				"description" : "{Fire Elemental}\n",
-				"name" : "Fire Elemental",
-				"tooltip" : ""
+				"description" : "{Summon Fire Elementals}\nAlways casts this spell at Expert mastery.",
+				"name" : "Summon Fire Elementals",
+				"tooltip" : "Expert Summon Fire Elementals"
 			}
 		}
 	}

@@ -1,5 +1,6 @@
 {
 	"tortofroid" : {
+		"description" : "{green|Tortofroid}\n\n{gold|Special Abilities:}\nA sturdy neutral creature with attacks that ignore 20% of the target's defence.",
 		"abilities" : {
 			"reduceDef" : {
 				"type" : "ENEMY_DEFENCE_REDUCTION",

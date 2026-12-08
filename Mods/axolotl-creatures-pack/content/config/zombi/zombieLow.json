@@ -1,5 +1,6 @@
 {
 	"zombieLow" : {
+		"description" : "{green|Vengeful Dead}\n\n{gold|Special Abilities:}\nRestless undead that answer every assault with another blow. They retaliate without limit and have a 35% chance to inflict Aging after attacking.",
 		"abilities" : {
 			"undead" : {
 				"type" : "UNDEAD"

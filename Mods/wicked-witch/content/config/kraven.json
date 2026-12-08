@@ -1,5 +1,6 @@
 {
 	"kraven" : {
+		"description" : "{green|Raven}\n\n{gold|Special Abilities:}\nA Raven that raises enemy spell costs by 3 mana and has a 10% Magic Mirror chance. It is immune to Haste even with the Orb of Vulnerability present.",
 		"name" : {
 			"plural" : "Ravens",
 			"singular" : "Raven"

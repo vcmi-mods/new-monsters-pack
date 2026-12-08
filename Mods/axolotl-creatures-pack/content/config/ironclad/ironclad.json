@@ -1,5 +1,6 @@
 {
 	"ironclad" : {
+		"description" : "{green|Ironclad}\n\n{gold|Special Abilities:}\nAn armoured creature immune to Fear and Fire Magic, with complete spell damage reduction. It automatically maintains Advanced Air Shield in battle.",
 		"abilities" : {
 			"immuneToFire" : {
 				"type" : "SPELL_SCHOOL_IMMUNITY",

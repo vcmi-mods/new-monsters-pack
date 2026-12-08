@@ -1,0 +1,18 @@
+{
+	"stoneToFleshOnly" : {
+		"implements" : "spellEffect",
+		"script" : "spells/stoneToFlesh",
+		"patches" : [],
+		"schema" : {
+			"properties" : {
+				"type" : {},
+				"indirect" : {},
+				"optional" : {},
+				"ignoreImmunity" : {
+					"type" : "boolean"
+				}
+			},
+			"additionalProperties" : false
+		}
+	}
+}

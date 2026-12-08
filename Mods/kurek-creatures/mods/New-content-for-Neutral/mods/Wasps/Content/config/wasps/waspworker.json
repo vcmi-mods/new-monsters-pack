@@ -4,7 +4,7 @@
 			"singular" : "Wasp Worker",
 			"plural" : "Wasp Workers"
 		},
-		"description" : "{green|Wasp Worker}\r\n\r\nWorker Wasps are the lowest rank in the wasp hierarchy, tasked with gathering resources and constructing the hive. Though not particularly strong, their perseverance and determination make them a challenging opponent.\r\n\r\n{gold|Special Abilities:}\r\n{gold|Flight:} The Worker Wasp uses its ability to fly, making it harder to hit in combat.\r\n{gold|Venomous Sting (15% chance after attack):} After each attack, the Worker Wasp has a chance to poison the enemy, dealing additional damage over time.\r\n{gold|Strike and Return:} After attacking, the Worker Wasp can quickly retreat to a safer distance, avoiding retaliation.\r\n",
+		"description" : "{green|Wasp Worker}\r\n\r\nWorker Wasps are the lowest rank in the wasp hierarchy, tasked with gathering resources and constructing the hive. Though not particularly strong, their perseverance and determination make them a challenging opponent.\r\n\r\n{gold|Special Abilities:}\r\n{gold|Flight:} The Worker Wasp uses its ability to fly, making it harder to hit in combat.\r\n{gold|Venomous Sting (15% chance after attack):} After each attack, the Worker Wasp has a chance to poison the enemy, dealing additional damage over time.\r\n{gold|Strike and Return:} After attacking, the Worker Wasp can quickly retreat to a safer distance, after any retaliation.\r\n",
 		"faction" : "neutral",
 		"level" : 2,
 		"cost" : {

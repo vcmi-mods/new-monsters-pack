@@ -1,5 +1,6 @@
 {
 	"owlkinSage" : {
+		"description" : "{green|Owlkin Sage}\n\n{gold|Special Abilities:}\nA flying Owlkin with the same luck and alignment benefits. It can retaliate one additional time and heal allied creatures through its First Aid ability.",
 		"abilities" : {
 			"flier" : {
 				"type" : "FLYING"
@@ -27,7 +28,8 @@
 			},
 
 			"heals" : {
-				"type" : "HEALER"
+				"type" : "HEALER",
+				"subtype" : "firstAid"
 			}
 		},
 		"stackExperience" : [

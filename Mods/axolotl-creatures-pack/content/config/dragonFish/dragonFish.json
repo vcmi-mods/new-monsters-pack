@@ -1,5 +1,6 @@
 {
 	"dragonFish" : {
+		"description" : "{green|Dragonfish}\n\n{gold|Special Abilities:}\nA flying dragon adapted to aquatic travel. Dragonfish allow their hero to board ships without the usual movement penalty and take no damage from Water Magic.",
 		"abilities" : {
 			"dragonNature" : {
 				"type" : "DRAGON_NATURE"

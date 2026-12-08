@@ -1,5 +1,62 @@
 {
 	"expRoboGriffAssu" : {
+		"description" : "{green|Assault Griffon}\n\n{gold|Special Abilities:}\nA flying mechanical griffon immune to Slow and Fear. It is unaffected by morale and prevents enemy retaliation.",
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACK_HEALTH",
+					"valueType" : "PERCENT_TO_BASE"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					5,
+					5,
+					5,
+					5,
+					5,
+					10
+				]
+			}
+		],
 		"name" : {
 			"plural" : "Assault Griffons",
 			"singular" : "Assault Griffon"
@@ -53,10 +110,6 @@
 				"type" : "SPELL_IMMUNITY",
 				"subtype" : "slow"
 			},
-			"spellimmunityquick" : {
-				"type" : "SPELL_IMMUNITY",
-				"subtype" : "quicksand"
-			},
 			"fearless" : {
 				"type" : "FEARFUL",
 				"valueType" : "AT_MOST",
@@ -64,7 +117,7 @@
 				"val" : 0
 			},
 			"nonliving" : {
-				"type" : "NON_LIVING",
+				"type" : "MECHANICAL",
 				"icon" : "iconsBig/cyberabo2.png"
 			},
 			"noRetaliation" : {

@@ -28,9 +28,9 @@
 		"specialty" : {
 			"bonuses" : {
 				"maxwaspwarrior" : {
-					"addInfo" : 3,
+					"type" : "SPELL",
 					"subtype" : "summonwaspwarrior",
-					"type" : "SPECIAL_FIXED_VALUE_ENCHANT"
+					"val" : 3
 				}
 			}
 		},

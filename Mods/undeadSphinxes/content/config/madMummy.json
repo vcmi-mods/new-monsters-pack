@@ -1,5 +1,6 @@
 {
 	"madMummy" : {
+		"description" : "{green|Cursed Mummy}\n\n{gold|Special Abilities:}\nAn undead mummy that moves by teleportation. Its attacks have a 50% chance to inflict Curse, and it is automatically enchanted with Expert Berserk.",
 		"name" : {
 			"plural" : "Cursed Mummies",
 			"singular" : "Cursed Mummy"

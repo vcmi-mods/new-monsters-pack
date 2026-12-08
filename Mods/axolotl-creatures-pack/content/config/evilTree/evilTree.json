@@ -1,5 +1,6 @@
 {
 	"evilTree" : {
+		"description" : "{green|Evil Tree}\n\n{gold|Special Abilities:}\nA hostile tree creature immune to mind spells.",
 		"abilities" : {
 			"mindImmunity" : {
 				"type" : "MIND_IMMUNITY"

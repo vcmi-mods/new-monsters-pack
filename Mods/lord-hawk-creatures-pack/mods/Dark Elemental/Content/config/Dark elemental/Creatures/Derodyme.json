@@ -1,5 +1,62 @@
 {
 	"aaDerodyme" : {
+		"description" : "{green|Derodyme}\n\n{gold|Special Abilities:}\nAn undead creature with the King III trait (susceptible to Expert Slayer). It can cast Advanced Forgetfulness once per battle and has a 50% chance to inflict Sorrow before attacking.",
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACK_HEALTH",
+					"valueType" : "PERCENT_TO_BASE"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					5,
+					5,
+					5,
+					5,
+					5,
+					10
+				]
+			}
+		],
 		"name" : {
 			"plural" : "Derodymes",
 			"singular" : "Derodyme"
@@ -56,6 +113,7 @@
 				"val" : 3
 			},
 			"castsforgetfulness" : {
+				"description" : "{Forgetfulness}\nCan cast Advanced Forgetfulness once per battle, preventing the target shooter from firing for 3 rounds.",
 				"type" : "SPELLCASTER",
 				"subtype" : "forgetfulness",
 				"val" : 2,
@@ -70,6 +128,7 @@
 				"val" : 3
 			},
 			"Depresion" : {
+				"description" : "{Depression}\n50% chance before attacking to cast Advanced Sorrow on the target, reducing its morale by 2.",
 				"type" : "SPELL_BEFORE_ATTACK",
 				"subtype" : "sorrow",
 				"val" : 50,

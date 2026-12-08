@@ -1,5 +1,6 @@
 {
 	"hulkBuster" : {
+		"description" : "{green|Hulkbuster}\n\n{gold|Special Abilities:}\nA stronger Ironclad that maintains Expert Air Shield and deals 50% extra damage against creatures bearing the King trait. It retains Fear immunity, Fire Magic immunity and complete spell damage reduction.",
 		"abilities" : {
 			"immuneToFire" : {
 				"type" : "SPELL_SCHOOL_IMMUNITY",

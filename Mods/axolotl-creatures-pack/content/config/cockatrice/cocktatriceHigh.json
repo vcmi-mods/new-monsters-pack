@@ -1,5 +1,6 @@
 {
 	"cockatriceHigh" : {
+		"description" : "{green|Ravenous Coctatrice}\n\n{gold|Special Abilities:}\nA deadly cockatrice whose melee attacks can kill creatures outright through Death Stare. Its attacks also have a 30% chance to petrify their target.",
 		"abilities" : {
 			"deathStare" : {
 				"type" : "BATTLE_EVENT_TRIGGER",

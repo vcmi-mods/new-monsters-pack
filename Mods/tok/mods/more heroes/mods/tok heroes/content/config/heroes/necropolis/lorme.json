@@ -3,18 +3,18 @@
 		"army" : [
 			{
 				"creature" : "cr_plaguedoctor",
-				"max" : 10,
-				"min" : 5
+				"min" : 2,
+				"max" : 4
 			},
 			{
 				"creature" : "cr_plaguedoctor",
-				"max" : 10,
-				"min" : 5
+				"min" : 2,
+				"max" : 4
 			},
 			{
 				"creature" : "cr_plaguedoctor",
-				"max" : 10,
-				"min" : 5
+				"min" : 2,
+				"max" : 4
 			}
 		],
 		"class" : "necromancer",
@@ -22,8 +22,8 @@
 			"deathRipple"
 		],
 		"images" : {
-			"large" : "heroes/necropolis/lorme_l.bmp",
-			"small" : "heroes/necropolis/lorme_s.bmp",
+			"large" : "heroes/necropolis/lorme_l.png",
+			"small" : "heroes/necropolis/lorme_s.png",
 			"specialtyLarge" : "heroes/necropolis/lorme_sl.png",
 			"specialtySmall" : "heroes/necropolis/lorme_ss.png"
 		},
@@ -44,7 +44,7 @@
 			"biography" : "",
 			"name" : "Lorme",
 			"specialty" : {
-				"description" : "Increases Speed of any Plague Doctor by 1 and their Attack and Defense skills by 5% for every 4 levels.",
+				"description" : "Plague Doctors gain +1 Speed and +5% base Attack and Defense for each 4 hero levels, rounded up to whole stat points.",
 				"name" : "Plague Doctor",
 				"tooltip" : "Creature bonus: Plague Doctor"
 			}

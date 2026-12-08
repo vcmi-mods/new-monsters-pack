@@ -7,7 +7,7 @@
 			"earth" : true
 		},
 		"level" : 1,
-		"power" : 1,
+		"power" : 0,
 		"defaultGainChance" : 3,
 		"gainChance" : {
 			"tower" : 4,
@@ -37,11 +37,12 @@
 						"dispelNeutral" : false,
 						"dispelPositive" : true,
 						"ignoreImmunity" : true,
-						"optional" : false,
+						"optional" : true,
 						"type" : "core:dispel"
 					},
 					"directDamage" : {
-						"type" : "core:damage"
+						"type" : "core:damage",
+						"optional" : true
 					}
 				},
 				"cost" : 3,
@@ -63,12 +64,13 @@
 
 						"ignoreImmunity" : true,
 
-						"optional" : false,
+						"optional" : true,
 
 						"type" : "core:dispel"
 					},
 					"directDamage" : {
-						"type" : "core:damage"
+						"type" : "core:damage",
+						"optional" : true
 					}
 				},
 
@@ -93,12 +95,13 @@
 
 						"ignoreImmunity" : true,
 
-						"optional" : false,
+						"optional" : true,
 
 						"type" : "core:dispel"
 					},
 					"directDamage" : {
-						"type" : "core:damage"
+						"type" : "core:damage",
+						"optional" : true
 					}
 				},
 
@@ -133,7 +136,8 @@
 						"type" : "core:dispel"
 					},
 					"directDamage" : {
-						"type" : "core:damage"
+						"type" : "core:damage",
+						"optional" : true
 					}
 				},
 
@@ -163,12 +167,13 @@
 
 						"ignoreImmunity" : true,
 
-						"optional" : false,
+						"optional" : true,
 
 						"type" : "core:dispel"
 					},
 					"directDamage" : {
-						"type" : "core:damage"
+						"type" : "core:damage",
+						"optional" : true
 					}
 				},
 

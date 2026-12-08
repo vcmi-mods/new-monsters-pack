@@ -110,8 +110,19 @@ jobs:
           # jstyleson (not jq) - mod.json is JSON-with-comments, which jq cannot parse.
           # Resolve mod.json case-insensitively (it may not be lower-case on disk).
           if ! python3 -c "import jstyleson, sys, os; f=next((n for n in os.listdir('.') if n.lower()=='mod.json'), None); sys.exit(0 if f and jstyleson.load(open(f)).get('modType')=='Translation' else 1)"; then
-            printf '{ "activePreset": "default", "presets": { "default": { "mods": [ "vcmi", "core", "%s" ]}}}' "$MOD_NAME" >~/.config/vcmi/modSettings.json
-            vcmiserver --translate-mod=${MOD_NAME}
+            DIR="$HOME/.cache/vcmi/extracted/translationFull/${MOD_NAME}"
+            STAGE=$(mktemp -d)
+            trap 'rm -rf "$STAGE"' EXIT
+            for EXCLUDE in "lord-hawk-creatures-pack.man at arms" "kurek-creatures.new-content-for-castle.squires"; do
+              PYTHONPATH=.github python3 .github/write_mod_preset.py "$MOD_NAME" --exclude "$EXCLUDE"
+              rm -rf "$DIR"
+              vcmiserver --translate-mod="$MOD_NAME"
+              test -d "$DIR" && test -n "$(ls -A "$DIR")" || exit 1
+              python3 .github/merge_dirs.py "$DIR" "$STAGE" --preserve-english
+            done
+            rm -rf "$DIR"
+            mkdir -p "$(dirname "$DIR")"
+            mv "$STAGE" "$DIR"
           fi
 
       - name: Check translations folder
@@ -128,8 +139,7 @@ jobs:
       - name: Refresh translation files
         if: steps.check.outputs.translations_present == 'true' && github.event_name != 'pull_request'
         run: |
-          find . -iname english.json -delete
-          python3 .github/merge_dirs.py "$HOME/.cache/vcmi/extracted/translationFull/${MOD_NAME}" .
+          python3 .github/merge_dirs.py "$HOME/.cache/vcmi/extracted/translationFull/${MOD_NAME}" . --preserve-english
 
       # Generation must finish before the commit and before the dummy-run, so the
       # commit captures every generated file and the dummy-run validates the final state.
@@ -179,15 +189,30 @@ jobs:
       - name: Run VCMI
         if: env.VCMI_VERSION != ''
         run: |
-          PYTHONPATH=.github python3 .github/write_mod_preset.py "$MOD_NAME"
-          vcmiserver --dummy-run 2> >(tee error.log)
-          if [ ! -s error.log ]; then
-              echo "Validation OK!"
-              exit 0
-          else
-              echo "Validation failed!"
-              exit 1
-          fi
+          STATUS=0
+          for HOTA in with-hota without-hota; do
+            for COURTYARD in with-courtyard without-courtyard; do
+              EXTRA=()
+              if [[ "$HOTA" == "without-hota" ]]; then
+                EXTRA+=(--without-hota)
+              fi
+              if [[ "$COURTYARD" == "without-courtyard" ]]; then
+                EXTRA+=(--without-courtyard)
+              fi
+              for EXCLUDE in "lord-hawk-creatures-pack.man at arms" "kurek-creatures.new-content-for-castle.squires"; do
+                echo "Validating $HOTA $COURTYARD with disabled submod: $EXCLUDE"
+                PYTHONPATH=.github python3 .github/write_mod_preset.py "$MOD_NAME" --exclude "$EXCLUDE" "${EXTRA[@]}" || exit 1
+                if vcmiserver --dummy-run 2>error.log && [ ! -s error.log ]; then
+                  echo "Validation OK!"
+                else
+                  cat error.log >&2
+                  echo "Validation failed!"
+                  STATUS=1
+                fi
+              done
+            done
+          done
+          exit "$STATUS"
 
       # Single commit so generated translations, exported metadata and migrated
       # descriptions all persist. always() so they are committed even if the

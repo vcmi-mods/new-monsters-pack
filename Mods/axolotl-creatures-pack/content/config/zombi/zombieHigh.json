@@ -1,5 +1,6 @@
 {
 	"zombieHigh" : {
+		"description" : "{green|Unforgiven Dead}\n\n{gold|Special Abilities:}\nThese relentless undead are the stronger form of the Vengeful Dead. They retaliate without limit and have a 55% chance to inflict Aging after attacking.",
 		"abilities" : {
 			"undead" : {
 				"type" : "UNDEAD"

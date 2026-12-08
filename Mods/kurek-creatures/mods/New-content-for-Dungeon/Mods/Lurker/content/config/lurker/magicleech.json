@@ -209,9 +209,7 @@
 			"iconScroll" : "Iconsbig/magicleechspellScroll.png"
 		},
 		"targetCondition" : {
-			"noneOf" : {
-				"core:bonus.SPELL_IMMUNITY" : "normal"
-			}
+			"noneOf" : {}
 		}
 	}
 }

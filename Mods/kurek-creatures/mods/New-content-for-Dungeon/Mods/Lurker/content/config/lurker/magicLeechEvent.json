@@ -1,0 +1,21 @@
+{
+	"lurkerMagicLeech" : {
+		"implements" : "battleEvent",
+		"script" : "battleEvent/lurkerMagicLeech",
+		"patches" : [],
+		"priority" : 0,
+		"schema" : {
+			"required" : [
+				"spell"
+			],
+			"properties" : {
+				"spell" : {
+					"type" : "string",
+					"entity" : "spell"
+				}
+			},
+			"additionalProperties" : false
+		},
+		"description" : "{Magic Leech}\n15% chance before attacking to enchant a friendly spellcaster, or itself if no eligible caster is present."
+	}
+}

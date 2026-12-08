@@ -9,8 +9,8 @@
 		],
 		"class" : "hc_explorer",
 		"images" : {
-			"large" : "heroes/neutral/larami_l.bmp",
-			"small" : "heroes/neutral/larami_s.bmp",
+			"large" : "heroes/neutral/larami_l.png",
+			"small" : "heroes/neutral/larami_s.png",
 			"specialtyLarge" : "heroes/neutral/larami_sl.png",
 			"specialtySmall" : "heroes/neutral/larami_ss.png"
 		},
@@ -31,9 +31,9 @@
 			"biography" : "",
 			"name" : "Larami",
 			"specialty" : {
-				"description" : "{Dinosaur}\n\nIncreases Speed of any Dinosaur by 2 and their Attack and Defense skills by 5% for every 7 levels.",
+				"description" : "Tyrannosaurs gain +1 Speed and +5% base Attack and Defense for each 7 hero levels. Stat bonuses are rounded up.",
 				"name" : "Dinosaur",
-				"tooltip" : "Creature bonus: Dinosaur"
+				"tooltip" : "Tyrannosaurs: +1 Speed and scaling Attack/Defense."
 			}
 		}
 	}

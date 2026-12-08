@@ -1,5 +1,6 @@
 {
 	"acpWilloWisp" : {
+		"description" : "{green|Will-o-wisp}\n\n{gold|Special Abilities:}\nA dangerous swamp spirit immune to Inferno even with the Orb of Vulnerability present. Its hero ignores swamp movement penalties. Its Inferno Strike hits units within two hexes of the struck hex, including allies, but not the attacker itself.",
 		"name" : {
 			"plural" : "Will-o-wisp",
 			"singular" : "Will-o-wisp"
@@ -47,12 +48,65 @@
 		"abilities" : {
 			"moveSwamp" : {
 				"type" : "NO_TERRAIN_PENALTY",
-				"subtype" : "swamp"
+				"subtype" : "swamp",
+				"propagator" : "HERO"
 			},
 			"cloudAttack" : {
-				"type" : "SPELL_LIKE_ATTACK",
-				"subtype" : "inferno",
-				"val" : 1
+				"type" : "MULTIHEX_UNIT_ATTACK",
+				"addInfo" : [
+					"L",
+					"R",
+					"B",
+					"FF",
+					"FL",
+					"LF",
+					"FR",
+					"RF",
+					"LL"
+				],
+				"description" : "{Inferno Strike}\nHits all units within 2 hexes of the struck hex, including allies, but not itself."
+			},
+			"cloudAttackPart2" : {
+				"type" : "MULTIHEX_UNIT_ATTACK",
+				"addInfo" : [
+					"LB",
+					"BL",
+					"RR",
+					"RB",
+					"BR",
+					"FFF",
+					"FFL",
+					"FLF",
+					"LFF"
+				],
+				"hidden" : true
+			},
+			"cloudAttackPart3" : {
+				"type" : "MULTIHEX_UNIT_ATTACK",
+				"addInfo" : [
+					"FFR",
+					"FRF",
+					"RFF",
+					"FLL",
+					"LFL",
+					"LLF",
+					"FRR",
+					"RFR",
+					"RRF"
+				],
+				"hidden" : true
+			},
+			"cloudAttackPart4" : {
+				"type" : "MULTIHEX_UNIT_ATTACK",
+				"addInfo" : [
+					"LLB",
+					"LBL",
+					"BLL",
+					"RRB",
+					"RBR",
+					"BRR"
+				],
+				"hidden" : true
 			},
 			"infernoImmunity" : {
 				"type" : "SPELL_IMMUNITY",

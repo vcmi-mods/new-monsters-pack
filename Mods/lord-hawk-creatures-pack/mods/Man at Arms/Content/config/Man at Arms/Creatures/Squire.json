@@ -1,5 +1,62 @@
 {
 	"caSquire" : {
+		"description" : "{green|Squire}\n\n{gold|Special Abilities:}\nA flail-wielding warrior whose melee attacks have a 10% chance to stun the target for three rounds. Stunned enemies cannot act or retaliate, and taking damage does not end the stun.",
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACK_HEALTH",
+					"valueType" : "PERCENT_TO_BASE"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					5,
+					5,
+					5,
+					5,
+					5,
+					10
+				]
+			}
+		],
 		"name" : {
 			"plural" : "Squires",
 			"singular" : "Squire"
@@ -49,6 +106,7 @@
 		"speed" : 5,
 		"abilities" : {
 			"stun" : {
+				"description" : "{Stun Attack}\n10% chance to stun the enemy after a melee attack for 3 rounds. The stunned stack cannot act or retaliate; being attacked does not end the stun.",
 				"type" : "SPELL_AFTER_ATTACK",
 				"subtype" : "hstun",
 				"val" : 10,

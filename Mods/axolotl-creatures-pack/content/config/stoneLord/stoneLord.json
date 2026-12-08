@@ -1,5 +1,6 @@
 {
 	"stoneLord" : {
+		"description" : "{green|Stone Lord}\n\n{gold|Special Abilities:}\nAn advanced stone construct unaffected by morale. It can cast Expert Earthquake three times per battle to damage enemy fortifications.",
 		"abilities" : {
 			"nonLiving" : {
 				"type" : "NON_LIVING"

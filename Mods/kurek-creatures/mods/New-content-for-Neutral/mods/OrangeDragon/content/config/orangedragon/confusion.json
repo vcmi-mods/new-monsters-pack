@@ -29,7 +29,8 @@
 			"noneOf" : {
 				"core:bonus.MIND_IMMUNITY" : "normal",
 				"core:bonus.NON_LIVING" : "normal",
-				"core:bonus.UNDEAD" : "normal"
+				"core:bonus.UNDEAD" : "normal",
+				"core:bonus.MECHANICAL" : "normal"
 			}
 		},
 

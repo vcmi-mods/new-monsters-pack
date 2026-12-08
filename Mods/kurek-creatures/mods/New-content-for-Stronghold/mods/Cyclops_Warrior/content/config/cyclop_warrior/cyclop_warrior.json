@@ -4,7 +4,7 @@
 			"plural" : "Cyclops Warriors",
 			"singular" : "Cyclops Warrior"
 		},
-		"description" : "{green|Cyclops Warrior}\r\n\r\nFearless combatants who have abandoned throwing boulders in favor of melee combat with massive clubs.\r\n\r\n{gold|Special Abilities:}\r\n Each of their strikes not only deals tremendous damage but also has a chance to stun the enemy, immobilizing them for one turn.\r\n\r\n Although they lack ranged attacks, they make up for it with exceptional resilience and devastating strength, making them unmatched in close-quarters battles. Their sheer brutality makes them a key unit for breaking through enemy lines.",
+		"description" : "{green|Cyclops Warrior}\r\n\r\nFearless combatants who have abandoned throwing boulders in favor of melee combat with massive clubs.\r\n\r\n{gold|Special Abilities:}\r\n Each of their strikes not only deals tremendous damage but also has a chance to stun the enemy, immobilizing them for up to two rounds.\r\n\r\n Although they lack ranged attacks, they make up for it with exceptional resilience and devastating strength, making them unmatched in close-quarters battles. Their sheer brutality makes them a key unit for breaking through enemy lines.",
 		"advMapAmount" : {
 			"max" : 7,
 			"min" : 3

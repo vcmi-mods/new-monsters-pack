@@ -22,10 +22,10 @@
 			"quicksand"
 		],
 		"images" : {
-			"large" : "heroes/neutral/gre_l.bmp",
-			"small" : "heroes/neutral/gre_s.bmp",
-			"specialtyLarge" : "heroes/neutral/gre_sl.bmp",
-			"specialtySmall" : "heroes/neutral/gre_ss.bmp"
+			"large" : "heroes/neutral/gre_l.png",
+			"small" : "heroes/neutral/gre_s.png",
+			"specialtyLarge" : "heroes/neutral/gre_sl.png",
+			"specialtySmall" : "heroes/neutral/gre_ss.png"
 		},
 		"skills" : [
 			{
@@ -40,9 +40,9 @@
 		"specialty" : {
 			"bonuses" : {
 				"quicksand" : {
-					"addInfo" : 3,
+					"type" : "SPELL",
 					"subtype" : "spell.quicksand",
-					"type" : "SPECIAL_FIXED_VALUE_ENCHANT"
+					"val" : 3
 				}
 			}
 		},
@@ -50,9 +50,9 @@
 			"biography" : "",
 			"name" : "Gre",
 			"specialty" : {
-				"description" : "{Quicksand}\n",
+				"description" : "{Quicksand}\nAlways casts this spell at Expert mastery.",
 				"name" : "Quicksand",
-				"tooltip" : ""
+				"tooltip" : "Expert Quicksand"
 			}
 		}
 	}

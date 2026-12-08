@@ -1,5 +1,6 @@
 {
 	"urox" : {
+		"description" : "{green|Urox}\n\n{gold|Special Abilities:}\nA charging beast with a tough hide. Its attacks ignore 15% of the target's defence, gain 5% damage per hex of charge, and it takes 30% less melee damage.",
 		"abilities" : {
 			"enemyDefenceReduction" : {
 				"type" : "ENEMY_DEFENCE_REDUCTION",
@@ -11,7 +12,8 @@
 				"val" : 30
 			},
 			"jousting" : {
-				"type" : "JOUSTING"
+				"type" : "JOUSTING",
+				"val" : 5
 			}
 		},
 		"stackExperience" : [

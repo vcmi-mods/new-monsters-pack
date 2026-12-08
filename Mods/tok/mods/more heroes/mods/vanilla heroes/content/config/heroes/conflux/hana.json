@@ -37,9 +37,9 @@
 		"specialty" : {
 			"bonuses" : {
 				"maxEarthElemental" : {
-					"addInfo" : 3,
+					"type" : "SPELL",
 					"subtype" : "spell.waterElemental",
-					"type" : "SPECIAL_FIXED_VALUE_ENCHANT"
+					"val" : 3
 				}
 			}
 		},
@@ -47,9 +47,9 @@
 			"biography" : "",
 			"name" : "Hana",
 			"specialty" : {
-				"description" : "{Water Elemental}\n",
-				"name" : "Water Elemental",
-				"tooltip" : ""
+				"description" : "{Summon Water Elementals}\nAlways casts this spell at Expert mastery.",
+				"name" : "Summon Water Elementals",
+				"tooltip" : "Expert Summon Water Elementals"
 			}
 		}
 	}

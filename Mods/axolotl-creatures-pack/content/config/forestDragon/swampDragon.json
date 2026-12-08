@@ -1,5 +1,6 @@
 {
 	"swampDragon" : {
+		"description" : "{green|Swamp Dragon}\n\n{gold|Special Abilities:}\nA flying dragon adapted to the swamps. Like the Forest Dragon, it can return to its starting position after a melee strike, without preventing normal retaliation.",
 		"abilities" : {
 			"strikeAndReturn" : {
 				"type" : "RETURN_AFTER_STRIKE"

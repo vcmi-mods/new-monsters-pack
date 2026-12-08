@@ -13,7 +13,6 @@
 	"depends" : [
 		"tides-of-war",
 		"tides-of-war.skills",
-		"ruins-town",
 		"new-monsters-pack.tok.more creatures",
 		"new-monsters-pack.tok.more heroes.neutral classes"
 	],
@@ -26,6 +25,6 @@
 		]
 	},
 	"heroes" : [
-		"config/heroes/neutral/larami.json" // tyrannosaurus
+		"config/heroes/neutral/larami.json"
 	]
 }

@@ -41,9 +41,9 @@
 			"biography" : "",
 			"name" : "Velochi",
 			"specialty" : {
-				"tooltip" : "Secondary Skill Bonus: Archery",
+				"tooltip" : "Secondary skill bonus: Archery",
 				"name" : "Archery",
-				"description" : "Receives a 5% per level bonus to Archery skill percentage."
+				"description" : "Receives a 5% per hero level bonus to the Archery skill effect."
 			}
 		}
 	}

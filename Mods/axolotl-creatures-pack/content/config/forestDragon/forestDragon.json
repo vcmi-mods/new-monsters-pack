@@ -1,5 +1,6 @@
 {
 	"forestDragon" : {
+		"description" : "{green|Forest Dragon}\n\n{gold|Special Abilities:}\nA flying dragon that can return to its starting position after a melee strike. Its target can retaliate normally if able.",
 		"abilities" : {
 			"strikeAndReturn" : {
 				"type" : "RETURN_AFTER_STRIKE"

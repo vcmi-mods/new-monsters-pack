@@ -39,7 +39,7 @@
 				"val" : 1,
 				"addInfo" : 1,
 				"icon" : "wasps/bonusdronesymbiosis.png",
-				"description" : "{Symbiosis with Queen}\n Copulates with the Queen before their action, fully healing Queen."
+				"description" : "{Symbiosis with Queen}\n Before its action, heals allied queens by up to 800 HP per drone, without resurrection."
 			},
 			"flying" : {
 				"type" : "FLYING",

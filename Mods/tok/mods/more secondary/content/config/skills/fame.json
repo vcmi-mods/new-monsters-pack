@@ -1,7 +1,7 @@
 {
 	"fame" : {
 		"name" : "Fame",
-		"specialty" : [], // generic specialty not applicable
+		"specialty" : [],
 		"gainChance" : {
 			"might" : 1,
 			"magic" : 1
@@ -13,7 +13,7 @@
 				"large" : "skills/fame/LargeBasic.png",
 				"scenarioBonus" : "skills/fame/blank.png"
 			},
-			"description" : "{Basic fame}\n\nIncreases the weekly creature growth by 2 for level 1 creatures and by 1 for level 2 creatures",
+			"description" : "{Basic Fame}\n\nIn the town occupied by the hero, weekly growth increases by 2 tier-1 and 1 tier-2 creatures.",
 			"effects" : {
 				"growth1" : {
 					"type" : "CREATURE_GROWTH",
@@ -36,7 +36,7 @@
 				"large" : "skills/fame/LargeAdvanced.png",
 				"scenarioBonus" : "skills/fame/blank.png"
 			},
-			"description" : "{Advanced fame}\n\nIncreases the weekly creature growth by 4 for level 1 creatures, by 2 for level 2 creatures and by 1 for level 3 creatures",
+			"description" : "{Advanced Fame}\n\nIn the town occupied by the hero, weekly growth increases by 4 tier-1, 2 tier-2 and 1 tier-3 creatures.",
 			"effects" : {
 				"growth1" : {
 					"type" : "CREATURE_GROWTH",
@@ -65,8 +65,26 @@
 				"large" : "skills/fame/LargeExpert.png",
 				"scenarioBonus" : "skills/fame/blank.png"
 			},
-			"description" : "{Expert fame}\n\nIncreases the weekly creature growth by 25%",
+			"description" : "{Expert Fame}\n\nIn the town occupied by the hero, weekly growth increases by 4 tier-1, 2 tier-2 and 1 tier-3 creatures, plus 25% of the sum of base growth and the fortification growth bonus for each dwelling (rounded down).",
 			"effects" : {
+				"growth1" : {
+					"type" : "CREATURE_GROWTH",
+					"val" : 4,
+					"subtype" : "creatureLevel1",
+					"propagator" : "TOWN_AND_VISITOR"
+				},
+				"growth2" : {
+					"type" : "CREATURE_GROWTH",
+					"val" : 2,
+					"subtype" : "creatureLevel2",
+					"propagator" : "TOWN_AND_VISITOR"
+				},
+				"growth3" : {
+					"type" : "CREATURE_GROWTH",
+					"val" : 1,
+					"subtype" : "creatureLevel3",
+					"propagator" : "TOWN_AND_VISITOR"
+				},
 				"growth" : {
 					"type" : "CREATURE_GROWTH_PERCENT",
 					"val" : 25,

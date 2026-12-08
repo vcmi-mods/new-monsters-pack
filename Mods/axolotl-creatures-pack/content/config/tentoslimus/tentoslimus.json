@@ -1,5 +1,6 @@
 {
 	"tentoslimus" : {
+		"description" : "{green|Tentoslimus}\n\n{gold|Special Abilities:}\nA dangerous creature that recovers 30% of damage dealt to living targets as health through life drain and is immune to charge bonuses. Its presence prevents retreat or surrender in battles between heroes.",
 		"abilities" : {
 			"lifeDrain" : {
 				"type" : "BATTLE_EVENT_TRIGGER",
@@ -110,7 +111,7 @@
 			},
 			{
 				"bonus" : {
-					"addInfo" : 1000,
+					"addInfo" : [ 3, 0, -1 ],
 					"subtype" : "weakness",
 					"type" : "SPELL_AFTER_ATTACK"
 				},

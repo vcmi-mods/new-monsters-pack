@@ -21,8 +21,8 @@
 		"images" : {
 			"large" : "heroes/ruins/mabon_l.bmp",
 			"small" : "heroes/ruins/mabon_s.bmp",
-			"specialtyLarge" : "heroes/ruins/mabon_sl.png",
-			"specialtySmall" : "heroes/ruins/mabon_ss.png"
+			"specialtyLarge" : "heroes/ruins/mabon_sl.bmp",
+			"specialtySmall" : "heroes/ruins/mabon_ss.bmp"
 		},
 		"skills" : [
 			{
@@ -38,8 +38,8 @@
 			"bonuses" : {
 				"lumber" : {
 					"type" : "GENERATE_RESOURCE",
-					"subtype" : "gems",
-					"val" : 1
+					"subtype" : "gold",
+					"val" : 350
 				}
 			}
 		},
@@ -47,9 +47,9 @@
 			"biography" : "A gardener proud of his seedlings, the spreading of a decelerated life and peaceful coexistence. Probably influenced by his supernatural luck that guarantees surprises in his days and blossoming of his plants.",
 			"name" : "Mabon",
 			"specialty" : {
-				"description" : "+350 Gold each day",
+				"description" : "Generates 350 gold per day for the kingdom.",
 				"name" : "+350 Gold",
-				"tooltip" : "Increases kingdom's income by 350 gold per day."
+				"tooltip" : "Income: +350 gold/day."
 			}
 		}
 	}

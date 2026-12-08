@@ -304,7 +304,7 @@
 				"bonus" : {
 					"type" : "FEARFUL",
 					"valueType" : "AT_MOST",
-					"description" : "PLACEHOLDER",
+					"description" : "{Fearless}\nImmune to fear.",
 					"val" : 0
 				},
 

@@ -1,5 +1,6 @@
 {
 	"vileTortofroid" : {
+		"description" : "{green|Vile Tortofroid}\n\n{gold|Special Abilities:}\nAn upgraded Tortofroid. Its strikes ignore 25% of the target's defence and have a 25% chance to inflict Disease after a melee attack.",
 		"abilities" : {
 			"reduceDef" : {
 				"type" : "ENEMY_DEFENCE_REDUCTION",

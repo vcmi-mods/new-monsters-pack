@@ -1,5 +1,62 @@
 {
 	"manAtArms" : {
+		"description" : "{green|Man-at-Arms}\n\n{gold|Special Abilities:}\nAn upgraded Squire whose melee attacks have a 20% chance to stun enemies for three rounds. Stunned enemies cannot act or retaliate, and taking damage does not end the stun. Men-at-Arms are themselves immune to Stun.",
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACK_HEALTH",
+					"valueType" : "PERCENT_TO_BASE"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					5,
+					5,
+					5,
+					5,
+					5,
+					10
+				]
+			}
+		],
 		"name" : {
 			"plural" : "Men-at-Arms",
 			"singular" : "Man-at-Arms"
@@ -46,6 +103,7 @@
 		"speed" : 6,
 		"abilities" : {
 			"stun" : {
+				"description" : "{Stun Attack}\n20% chance to stun the enemy after a melee attack for 3 rounds. The stunned stack cannot act or retaliate; being attacked does not end the stun.",
 				"type" : "SPELL_AFTER_ATTACK",
 				"subtype" : "hstun",
 				"val" : 20,

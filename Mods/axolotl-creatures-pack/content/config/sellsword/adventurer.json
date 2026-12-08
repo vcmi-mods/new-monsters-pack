@@ -1,5 +1,6 @@
 {
 	"adventurer" : {
+		"description" : "{green|Adventurer}\n\n{gold|Special Abilities:}\nAn experienced mercenary unaffected by morale. Adventurers generate 550 gold per day for their hero and reduce the cost of surrender by 60%.",
 		"abilities" : {
 			"noMorale" : {
 				"type" : "NO_MORALE"

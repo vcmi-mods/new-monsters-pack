@@ -1,5 +1,6 @@
 {
 	"cr_monk_loxodon" : {
+		"description" : "{green|Monk Loxodon}\n\n{gold|Special Abilities:}\nA defensive warrior immune to Forgetfulness. It gains 16 additional defence when defending and grants adjacent allied stacks a 16% chance to resist hostile spells through its aura.",
 		"name" : {
 			"singular" : "Monk Loxodon",
 			"plural" : "Monk Loxodons"
@@ -40,10 +41,12 @@
 				"subtype" : "forgetfulness"
 			},
 			"defensive" : {
+				"description" : "{Defensive Stance}\nWhen defending, gains 16 additional defence points in addition to the normal defence bonus.",
 				"type" : "DEFENSIVE_STANCE",
 				"val" : 16
 			},
 			"doubleDamage" : {
+				"description" : "{Magic Resistance Aura}\nAdjacent allied stacks gain a 16% chance to resist hostile magical spells through the aura. Only the strongest adjacent aura counts; the bearer does not benefit from its own aura.",
 				"type" : "SPELL_RESISTANCE_AURA",
 				"val" : 16
 			}

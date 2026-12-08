@@ -1,5 +1,6 @@
 {
 	"veninScorpohand" : {
+		"description" : "{green|Venin Scorpohand}\n\n{gold|Special Abilities:}\nAn upgraded Scorpohand with a wider range of harmful effects. Its melee attacks can inflict Aging (20%), Poison (20%) and Weakness (60%).",
 		"abilities" : {
 			"castAge" : {
 				"type" : "SPELL_AFTER_ATTACK",

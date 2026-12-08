@@ -1,5 +1,6 @@
 {
 	"cheyenne" : {
+		"description" : "{green|Cheyenne}\n\n{gold|Special Abilities:}\nA ranged combatant with four shots that suffers no damage penalty when fighting in melee.",
 		"abilities" : {
 			"shoter" : {
 				"type" : "SHOOTER"
