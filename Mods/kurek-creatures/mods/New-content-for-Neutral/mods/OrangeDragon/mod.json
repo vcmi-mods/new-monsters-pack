@@ -1,5 +1,7 @@
 {
-	"scripts" : ["config/orangedragon/orangeCloneEvent.json"],
+	"scripts" : [
+		"config/orangedragon/orangeCloneEvent.json"
+	],
 	"name" : "Orange Dragon",
 	"description" : "New unit - Orange Dragon. Orange dragons have a 70% chance to reflect eligible hostile single-target spells cast by a hero onto a random enemy unit (Magic Mirror). They are not immune to all spells. With Stack Experience enabled, reflection increases by 3 percentage points per experience rank, reaching 100% at rank 10. They can also cast spells such as Confusion, Fire Ring, Fireball, Lightning Bolt, Ice Bolt, Ice Ring, Inferno, Meteor Shower, Chain Lightning and Magic Arrow. Any forest under the protection of a orange dragon is a calm and magical place, one best left alone if you're wise. Like the sprite, this creature is born magically, spawned by the forces of Nature from a clear pool of water.",
 	"author" : "Kurek",

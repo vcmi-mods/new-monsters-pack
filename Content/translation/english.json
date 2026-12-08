@@ -897,6 +897,8 @@
 	"mod.undeadsphinxes.name" : "Undead Sphinxes",
 	"mod.wicked-witch.description" : "New Fortress creature: Wicked Witch. This creature can be bought only in external dwelling.",
 	"mod.wicked-witch.name" : "Wicked Witch",
+	"new-monsters-pack.kurek-creatures.new-content-for-dungeon.lurker.script.lurkerMagicLeech.description" : "{Magic Leech}\n15% chance before attacking to enchant a friendly spellcaster, or itself if no eligible caster is present.",
+	"new-monsters-pack.kurek-creatures.new-content-for-neutral.orangedragon.script.orangeSelfClone.description" : "{Self Clone}\n${val}% chance to clone itself before its first strike in an attack action, if it has no living clone. Does not trigger on counterattacks.",
 	"skill.new-monsters-pack.tok.more secondary.endurance.description.advanced" : "{Advanced Endurance}\n\nIncreases the base health of your creatures by 10%.",
 	"skill.new-monsters-pack.tok.more secondary.endurance.description.basic" : "{Basic Endurance}\n\nIncreases the base health of your creatures by 5%.",
 	"skill.new-monsters-pack.tok.more secondary.endurance.description.expert" : "{Expert Endurance}\n\nIncreases the base health of your creatures by 15%.",
@@ -1062,5 +1064,13 @@
 	"spell.new-monsters-pack.lord-hawk-creatures-pack.man at arms.hstun.description.basic" : "{Basic Stun}\r\n\r\nThe target enemy unit cannot act or retaliate for 1 round. Being attacked does not end the stun.",
 	"spell.new-monsters-pack.lord-hawk-creatures-pack.man at arms.hstun.description.expert" : "{Expert Stun}\r\n\r\nThe target enemy unit cannot act or retaliate for 3 rounds. Being attacked does not end the stun.",
 	"spell.new-monsters-pack.lord-hawk-creatures-pack.man at arms.hstun.description.none" : "{Stun}\r\n\r\nThe target enemy unit cannot act or retaliate for 1 round. Being attacked does not end the stun.",
-	"spell.new-monsters-pack.lord-hawk-creatures-pack.man at arms.hstun.name" : "Stun"
+	"spell.new-monsters-pack.lord-hawk-creatures-pack.man at arms.hstun.name" : "Stun",
+	"mod.kurek-creatures.new-content-for-castle.squires.courtyardcompat.name" : "Courtyard Compatibility - Stun Immunity",
+	"mod.kurek-creatures.new-content-for-castle.squires.courtyardcompat.description" : "Extends Man-at-Arms Stun immunity to Granite Cupid Stun from Courtyard. Neither spell is replaced.",
+	"mod.kurek-creatures.new-content-for-neutral.wasps.hotabalance.name" : "HotA Balance - Interference",
+	"mod.kurek-creatures.new-content-for-neutral.wasps.hotabalance.description" : "Transfers the class Resistance skill weight to Interference when the HotA skill is enabled.",
+	"mod.kurek-creatures.new-content-for-pavilion.pavilionpharaoh.hotabalance.name" : "HotA Balance - Interference",
+	"mod.kurek-creatures.new-content-for-pavilion.pavilionpharaoh.hotabalance.description" : "Transfers the class Resistance skill weight to Interference when the HotA skill is enabled.",
+	"mod.lord-hawk-creatures-pack.man at arms.courtyardcompat.name" : "Courtyard Compatibility - Stun Immunity",
+	"mod.lord-hawk-creatures-pack.man at arms.courtyardcompat.description" : "Extends Man-at-Arms Stun immunity to Granite Cupid Stun from Courtyard. Neither spell is replaced."
 }

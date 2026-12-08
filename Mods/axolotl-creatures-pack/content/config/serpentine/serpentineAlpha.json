@@ -121,7 +121,11 @@
 				"bonus" : {
 					"type" : "SPELL_AFTER_ATTACK",
 					"subtype" : "implosion",
-					"addInfo" : [ 3, 0, -1 ]
+					"addInfo" : [
+						3,
+						0,
+						-1
+					]
 				},
 				"values" : [
 					10,

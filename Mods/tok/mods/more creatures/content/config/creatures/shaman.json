@@ -37,7 +37,12 @@
 		},
 		"doubleWide" : false,
 		"abilities" : {
-			"alignmentMixNone" : {"type": "ALIGNMENT_MIX", "subtype": "alignmentNone", "propagator": "ARMY", "hidden": true},
+			"alignmentMixNone" : {
+				"type" : "ALIGNMENT_MIX",
+				"subtype" : "alignmentNone",
+				"propagator" : "ARMY",
+				"hidden" : true
+			},
 			"alignmentMixGood" : {
 				"description" : "{Non-evil army}\nGood, neutral and unaffiliated creatures in this army count as one alignment for the army composition morale bonus. Evil factions are not included.",
 				"propagator" : "ARMY",

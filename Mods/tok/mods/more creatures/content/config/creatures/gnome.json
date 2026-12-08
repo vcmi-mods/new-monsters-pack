@@ -37,7 +37,9 @@
 		},
 		"doubleWide" : false,
 		"abilities" : {
-			"shooter" : {"type": "SHOOTER"},
+			"shooter" : {
+				"type" : "SHOOTER"
+			},
 			"immuneToMind" : {
 				"type" : "MIND_IMMUNITY"
 			},

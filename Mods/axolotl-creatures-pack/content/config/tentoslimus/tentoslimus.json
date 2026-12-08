@@ -111,7 +111,11 @@
 			},
 			{
 				"bonus" : {
-					"addInfo" : [ 3, 0, -1 ],
+					"addInfo" : [
+						3,
+						0,
+						-1
+					],
 					"subtype" : "weakness",
 					"type" : "SPELL_AFTER_ATTACK"
 				},
