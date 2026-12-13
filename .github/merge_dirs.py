@@ -1,11 +1,10 @@
 #!/usr/bin/env python3
 import os
-import json
 import shutil
 import tempfile
 from pathlib import Path
 
-def merge_directories_overwrite(source_dir, dest_dir, preserve_english=False):
+def merge_directories_overwrite(source_dir, dest_dir):
     """
     Merge source_dir into dest_dir with case-insensitive handling (files & dirs).
     Overwrite mode: source files replace destination files when names match
@@ -98,16 +97,7 @@ def merge_directories_overwrite(source_dir, dest_dir, preserve_english=False):
                 target_file = target_dir / file_name
                 print(f"Creating: {target_file.relative_to(dest_path)}")
 
-            if preserve_english and file_lower == "english.json" and target_file.is_file():
-                # Exports may omit disabled content. Existing keys survive; exported values win.
-                old = json.loads(target_file.read_text(encoding="utf-8"))
-                new = json.loads(source_file.read_text(encoding="utf-8"))
-                if not isinstance(old, dict) or not isinstance(new, dict):
-                    raise ValueError(f"English translation is not a JSON object: {target_file}")
-                merged = dict(sorted({**old, **new}.items()))
-                target_file.write_text(json.dumps(merged, ensure_ascii=False, indent="\t", separators=(",", " : ")) + "\n", encoding="utf-8")
-            else:
-                shutil.copy2(source_file, target_file)
+            shutil.copy2(source_file, target_file) 
             list_cache.pop(target_dir.resolve(), None)
 
     return True
@@ -115,8 +105,8 @@ def merge_directories_overwrite(source_dir, dest_dir, preserve_english=False):
 
 if __name__ == "__main__":
     import sys
-    if len(sys.argv) not in (3, 4) or (len(sys.argv) == 4 and sys.argv[3] != "--preserve-english"):
-        print("Usage: python merge_dirs.py <source_dir> <dest_dir> [--preserve-english]")
+    if len(sys.argv) != 3:
+        print("Usage: python merge_dirs.py <source_dir> <dest_dir>")
         sys.exit(1)
-    ok = merge_directories_overwrite(sys.argv[1], sys.argv[2], len(sys.argv) == 4)
+    ok = merge_directories_overwrite(sys.argv[1], sys.argv[2])
     sys.exit(0 if ok else 2)
