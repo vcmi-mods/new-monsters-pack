@@ -14,7 +14,8 @@
 		"ruins-town",
 		"new-monsters-pack.tok.more creatures",
 		"new-monsters-pack.tok.more secondary",
-		"new-monsters-pack.tok.more heroes.neutral classes"
+		"new-monsters-pack.tok.more heroes.neutral classes",
+		"ruins-town.04modern"
 	],
 	"changelog" : {
 		"1.0" : [
